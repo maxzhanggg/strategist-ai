@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "evidence_type": "QCA_CURRENT_VERSION_READ_ONLY_END_TO_END",
+  "captured_at_utc": "2026-11-26T10:40:00Z",
+  "source": "Live Qoder Cloud Agents Managed/CAS MCP tools",
+  "session": {
+    "id": "sess_00wnhpclzjd35w26d93e",
+    "workspace_id": "ws_00vvwe3fbmscgli9n58s",
+    "title": "Current-version QCA E2E evidence — 2026-11-26",
+    "status": "idle",
+    "stop_reason": "end_turn",
+    "created_at": "2026-11-26T10:25:00.399853Z",
+    "message_processed_at": "2026-11-26T10:36:50.483969124Z",
+    "completed_at": "2026-11-26T10:38:35.053493Z",
+    "active_seconds": 104.558465,
+    "total_credits": 15.45,
+    "account": "5857187",
+    "policy_version": "2.4.0",
+    "execution_boundary": "read_only_human_execution_authority"
+  },
+  "agent_versions": {
+    "coordinator": {
+      "id": "agent_00wflglzov8cg3wz53x9",
+      "name": "军师AI协调者",
+      "description_version": "v9",
+      "runtime_version": 11
+    },
+    "quant": {
+      "id": "agent_00wflfps12sxs2o560ap",
+      "name": "QQQ-SPY量化建模",
+      "runtime_version": 6
+    },
+    "risk": {
+      "id": "agent_00wflfq3h3cowgic0kji",
+      "name": "风控审计",
+      "runtime_version": 5
+    },
+    "environment_id": "env_00vvwwvk67im955wyolf",
+    "model": "qmodel_latest"
+  },
+  "real_dashboard_inputs": [
+    {
+      "path": "evidence/qca/2026-11-26/dashboard_account_snapshot.json",
+      "sha256": "b00383acc2978cdebd18b180221dc1ecd099d62a1821ba3e05d5e593568882b6"
+    },
+    {
+      "path": "evidence/qca/2026-11-26/dashboard_quant_QQQ.json",
+      "sha256": "385a5a641fda60b3c4f99ebc914812a7cff9b20432b183f05ff9b1c7f25e4272"
+    },
+    {
+      "path": "evidence/qca/2026-11-26/dashboard_quant_SPY.json",
+      "sha256": "8a9e796516b872f942ec674844986d71a081c3cea2858b63c9234e177a17aa31"
+    }
+  ],
+  "observed_workflow": {
+    "coordinator_read_only_tools": [
+      "quote_market_state",
+      "create_agent x2",
+      "send_to_agent",
+      "Bash append decisions.jsonl"
+    ],
+    "parallel_child_threads": [
+      {
+        "agent": "QQQ-SPY量化建模 v6",
+        "thread_id": "sthr_00wnisz59g9a8tr1tr2j",
+        "reported_result": "QQQ=WAIT; SPY=WAIT; no option candidate; data defects disclosed"
+      },
+      {
+        "agent": "风控审计 v5",
+        "thread_id": "sthr_00wnisz6fwj5s9tv9e62",
+        "reported_result": "VETO new entry (WAIT + conservative degradation); account cross-check zero difference"
+      }
+    ],
+    "cloud_logs_reported_by_agents": {
+      "quant_signals.jsonl": "2 AUDIT records",
+      "risk_audit.jsonl": "1 record",
+      "decisions.jsonl": "1 record"
+    },
+    "cloud_log_export_status": "Agent-reported paths under /data; raw session events are exported separately in qca_e2e_events.json"
+  },
+  "verified_account_cross_check": {
+    "account_id": "5857187",
+    "net_asset": 210975.177,
+    "cash": 210975.177,
+    "buying_power": 421950.354,
+    "positions": 0,
+    "total_exposure": 0,
+    "same_day_et_orders": 0,
+    "difference_from_dashboard_snapshot": "none"
+  },
+  "market_state_evidence": {
+    "tool": "quote_market_state",
+    "QQQ": "AFTER_HOURS_END",
+    "SPY": "AFTER_HOURS_END",
+    "time_date": 20261125,
+    "interpretation": "2026-11-26 Thanksgiving: US equity markets closed all day"
+  },
+  "final_decision": {
+    "signal": "WAIT",
+    "risk_verdict": "VETO_NEW_ENTRY",
+    "new_entry_allowed": false,
+    "orders_executed": 0,
+    "option_candidate": null,
+    "suggested_quantity": 0
+  },
+  "defects_discovered_by_the_run": [
+    "Dashboard phase=PREMARKET and minutesSinceOpen=-246 were incorrect on the Thanksgiving holiday; actual state was HOLIDAY/CLOSED.",
+    "quote_at and kline_last_bar_at rendered with implausible year +058871 because epoch milliseconds were misclassified as seconds.",
+    "microstructure was stale prior-session data with fresh=false.",
+    "tick_confirmation was UNAVAILABLE.",
+    "Local Dashboard episode authority was not readable from the cloud session and was marked [数据不可用]."
+  ],
+  "tool_failures_during_session": [],
+  "pre_run_transport_note": "One send_session_events request failed schema validation before delivery because the text block omitted type=text. The corrected request was accepted; no duplicate user message was sent.",
+  "final_output_event_id": "evt_00wniwidkskqoukjea9s",
+  "completion_event_id": "evt_00wniwyxn2xa8rty2iv7"
+}

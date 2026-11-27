@@ -1,0 +1,192 @@
+{
+  "schema_version": "1.0",
+  "account_id": "5857187",
+  "generated_at_utc": "2026-11-25T04:07:57.341629+00:00",
+  "scope": {
+    "current_competition_account_only": true,
+    "old_account_position_or_order_details_included": false,
+    "useful_kline_caches_retained": true,
+    "trading_or_account_writes_performed": false
+  },
+  "verified_account_snapshot": {
+    "account_id": "5857187",
+    "observed_at_utc": "2026-11-25T04:07:55.261701+00:00",
+    "source": "moomoo CLI sim account funds (read-only)",
+    "funds": {
+      "balance": "187462.536",
+      "hold": "0",
+      "long_mv": "0",
+      "max_power_long": "374925.072",
+      "mv": "0",
+      "short_mv": "0",
+      "total_asset": "187462.536"
+    },
+    "positions_record_count": 15,
+    "nonzero_position_count": 0,
+    "nonzero_positions": []
+  },
+  "official_starting_capital_assumption_usd": 100000.0,
+  "actual_account_opening_cash_verified": false,
+  "external_cash_flows_verified": false,
+  "snapshot_only_comparison": {
+    "nav_change_usd": 87462.536,
+    "nav_change_pct": 87.462536,
+    "interpretation": "Snapshot difference only. Not risk-adjusted return; not a reconciled trading result.",
+    "performance_claim_approved": false
+  },
+  "returned_order_history": {
+    "unique_orders": 244,
+    "filled_orders": 188,
+    "unfilled_or_cancelled_orders": 56,
+    "filled_orders_by_et_day": {
+      "2026-11-20": 26,
+      "2026-11-23": 38,
+      "2026-11-24": 124
+    },
+    "pagination_page_counts": [
+      {
+        "requested_market": "US_OPTION",
+        "next_key_sent": "",
+        "count": 50,
+        "has_more": true,
+        "next_key_received": "3304667"
+      },
+      {
+        "requested_market": "US_OPTION",
+        "next_key_sent": "3304667",
+        "count": 50,
+        "has_more": true,
+        "next_key_received": "3304269"
+      },
+      {
+        "requested_market": "US_OPTION",
+        "next_key_sent": "3304269",
+        "count": 50,
+        "has_more": true,
+        "next_key_received": "3302637"
+      },
+      {
+        "requested_market": "US_OPTION",
+        "next_key_sent": "3302637",
+        "count": 50,
+        "has_more": true,
+        "next_key_received": "3302227"
+      },
+      {
+        "requested_market": "US_OPTION",
+        "next_key_sent": "3302227",
+        "count": 44,
+        "has_more": false,
+        "next_key_received": "0"
+      },
+      {
+        "requested_market": "US",
+        "next_key_sent": "",
+        "count": 50,
+        "has_more": true,
+        "next_key_received": "3304667"
+      },
+      {
+        "requested_market": "US",
+        "next_key_sent": "3304667",
+        "count": 50,
+        "has_more": true,
+        "next_key_received": "3304269"
+      },
+      {
+        "requested_market": "US",
+        "next_key_sent": "3304269",
+        "count": 50,
+        "has_more": true,
+        "next_key_received": "3302637"
+      },
+      {
+        "requested_market": "US",
+        "next_key_sent": "3302637",
+        "count": 50,
+        "has_more": true,
+        "next_key_received": "3302227"
+      },
+      {
+        "requested_market": "US",
+        "next_key_sent": "3302227",
+        "count": 44,
+        "has_more": false,
+        "next_key_received": "0"
+      }
+    ]
+  },
+  "official_limit_history_proxies": {
+    "basis": "returned filled-order history only; no pending orders, expiry/exercise ledger, or continuous mark-to-market",
+    "official_initial_assets_usd": 100000.0,
+    "daily_executed_order_limit": 200,
+    "observed_max_filled_orders_per_et_day": 124,
+    "observed_peak_order_day_et": "2026-11-24",
+    "daily_order_limit_proxy_status": "PASS_PROXY",
+    "single_option_contract_limit_including_pending": 1000,
+    "observed_max_abs_option_contracts": 540.0,
+    "observed_peak_option_symbol": "QQQ261124P641000",
+    "option_contract_limit_proxy_status": "PASS_PROXY",
+    "stock_etf_per_ticker_exposure_limit_usd": 40000.0,
+    "observed_max_stock_etf_inventory_fill_price_notional_usd": 37230.299999999996,
+    "observed_peak_stock_etf_symbol": "SOXL",
+    "stock_etf_exposure_limit_proxy_status": "PASS_PROXY",
+    "simultaneous_position_limit": 100,
+    "observed_max_simultaneous_symbols_from_order_flow": 12,
+    "simultaneous_position_limit_proxy_status": "PASS_PROXY",
+    "stock_minimum_price_usd": 1.0,
+    "observed_min_stock_etf_fill_price_usd": 7.32,
+    "stock_price_limit_proxy_status": "PASS_PROXY",
+    "company_minimum_market_cap_usd": 500000000.0,
+    "market_cap_eligibility_verified": false,
+    "trading_window_et": "04:00-20:00",
+    "observed_filled_orders_created_outside_window_or_weekend": 1,
+    "outside_window_order_details": [
+      {
+        "order_id": "3301713",
+        "symbol": "ASST",
+        "created_at_et": "2026-11-23T02:37:42-05:00",
+        "updated_at_et": "2026-11-23T04:00:03-05:00",
+        "fill_inside_window": true
+      }
+    ],
+    "observed_fills_updated_outside_window_or_weekend": 0,
+    "trading_window_proxy_status": "REVIEW",
+    "caveats": [
+      "Pending open orders are not included, so the 1,000-contract option check is incomplete.",
+      "Stock/ETF exposure is inventory multiplied by each fill price, not continuous market value.",
+      "Symbols inferred from order flow may differ from platform position records after expiry, exercise, assignment, or forced liquidation.",
+      "Market capitalization and corporate-action eligibility require an independent instrument-level check."
+    ]
+  },
+  "unreconciled_order_only_diagnostics": {
+    "document_status": "ORDER_ONLY_DIAGNOSTICS_UNRECONCILED",
+    "closed_lot_matches": 61,
+    "winning_closed_lots": 34,
+    "losing_closed_lots": 27,
+    "win_rate_closed_lot_pct": 55.73770491803278,
+    "gross_profit_usd": 55963.653000000006,
+    "gross_loss_usd": 125637.54000000002,
+    "net_realized_pnl_gross_usd": -69673.88700000003,
+    "profit_factor": 0.4454373509701001,
+    "net_cash_flow_from_returned_fills_usd": -37244.76699999999,
+    "open_lot_count_from_order_reconstruction": 12,
+    "open_long_cost_from_order_reconstruction_usd": 123824.59999999999,
+    "open_short_proceeds_from_order_reconstruction_usd": 65620.0,
+    "current_platform_nonzero_position_count": 0,
+    "reconciliation_gap_usd_nav_minus_start_minus_reconstructed_pnl": 157136.423,
+    "reconciled": false,
+    "performance_claim_approved": false
+  },
+  "missing_evidence_for_risk_adjusted_scoring": [
+    "Complete official fill/cash-flow ledger including fees.",
+    "Expiry, exercise, assignment, corporate-action, and forced-liquidation records.",
+    "Intraday mark-to-market NAV history and a verified equity curve.",
+    "Reconciled maximum drawdown, Sharpe/Sortino, and return-frequency methodology.",
+    "Complete coordinator decisions.jsonl, risk_audit.jsonl, and quant_signals.jsonl exports.",
+    "End-to-end cloud-agent session evidence tied to the same decisions.",
+    "Backtest/walk-forward report and tick-level strategy-model report."
+  ],
+  "submission_ready": false,
+  "integrity_note": "No evidence, run record, fill, or agent conversation has been fabricated."
+}

@@ -1,0 +1,36 @@
+{
+  "record_type": "qca_authentic_completed_manual_schedule_run",
+  "run_id": "srun_74eb925a243e81f6673ac5eb",
+  "session_id": "sess_00wjbazf3er5sx1qnqe8",
+  "schedule_id": "sched_8e2a321aef94e89a4bf40512",
+  "template_id": "tmpl_98cad6edb3aa442af1a91cf7",
+  "template_version": 4,
+  "trigger_type": "manual",
+  "created_at": "2026-11-25T06:19:00Z",
+  "completed_at": "2026-11-25T06:20:07Z",
+  "duration_ms": 66427,
+  "status": "completed",
+  "error": null,
+  "account_id": "5857187",
+  "result": {
+    "market_state": "US market closed / overnight session",
+    "QQQ": {"regime": "RANDOM_WALK", "z": 1.18, "signal": "WAIT"},
+    "SPY": {"regime": "RANDOM_WALK", "z": 1.47, "signal": "WAIT"},
+    "positions": 0,
+    "wait_records_written": 2,
+    "next_force_flat_reminder": "2026-11-25 15:50 ET"
+  },
+  "usage": {"credits": 26.49, "model_credits": 26.29, "sandbox_runtime_credits": 0.2},
+  "completion_evidence": {
+    "top_level_idle_event_id": "evt_00wjbej2vkrnkhh2ysyn",
+    "top_level_idle_processed_at": "2026-11-25T06:20:07.166799Z",
+    "child_thread_idle_event_id": "evt_00wjbej4m08aolzovqdb",
+    "note": "Both child-thread and top-level idle were present; the top-level idle is the completion criterion."
+  },
+  "order_tools_called": false,
+  "notes": [
+    "This successful manual run occurred after the original evidence export and is therefore a supplement.",
+    "It used the historical quant template v4 snapshot; current configuration is quant template v2.3.1 with no Skill bindings.",
+    "Future cron reliability remains unverified."
+  ]
+}

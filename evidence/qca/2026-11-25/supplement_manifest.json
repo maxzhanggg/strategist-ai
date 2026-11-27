@@ -1,0 +1,124 @@
+{
+  "record_type": "evidence_supplement_integrity_manifest",
+  "generated_at_utc": "2026-11-25T07:01:58.472193+00:00",
+  "account_id": "5857187",
+  "file_count": 15,
+  "files": [
+    {
+      "path": "evidence\\local\\2026-11-25\\final_regression.json",
+      "bytes": 4198,
+      "sha256": "8abe198bca2d7180486a5009f4f5983006c2252681ac3688fedbef209146ff6f",
+      "parse_status": "json_ok",
+      "parse_error": null
+    },
+    {
+      "path": "evidence\\local\\2026-11-25\\readonly_smoke.json",
+      "bytes": 14506,
+      "sha256": "58c688a75b1d5b6c7a1f93d370e9444f1db3fa09e5fa32833fd88a4a5a5fa005",
+      "parse_status": "json_ok",
+      "parse_error": null
+    },
+    {
+      "path": "evidence\\qca\\2026-11-25\\agents.json",
+      "bytes": 6851,
+      "sha256": "5b0d14126fd1d09d2a12e890edbdc53f78fe090b522afaa8896c83b75e4983a9",
+      "parse_status": "json_ok",
+      "parse_error": null
+    },
+    {
+      "path": "evidence\\qca\\2026-11-25\\e2e_partial_success_sess_00wjb7z39g7peyinoy6n.json",
+      "bytes": 2498,
+      "sha256": "eb7a9bfd4bd3da6567f274a5484cad139ada3d1ccbc6008eb1a31443e4680ce1",
+      "parse_status": "json_ok",
+      "parse_error": null
+    },
+    {
+      "path": "evidence\\qca\\2026-11-25\\export_manifest.json",
+      "bytes": 14030,
+      "sha256": "039bd196759ef4765d316d07c0b2575512a11fe7adeed61040f94650c0f75bb2",
+      "parse_status": "json_ok",
+      "parse_error": null
+    },
+    {
+      "path": "evidence\\qca\\2026-11-25\\failed_schedule_runs.json",
+      "bytes": 11605,
+      "sha256": "7b18e0f9599fa71d46b15c44bd4cc508260e46253239408b3471f5a2e19f90c3",
+      "parse_status": "json_ok",
+      "parse_error": null
+    },
+    {
+      "path": "evidence\\qca\\2026-11-25\\manual_quant_run_srun_74eb925a243e81f6673ac5eb.json",
+      "bytes": 1560,
+      "sha256": "b5c6b07a7c25d5763f8f183d9d7124f7325bfe9a2725331ae0f56b724a0f14f4",
+      "parse_status": "json_ok",
+      "parse_error": null
+    },
+    {
+      "path": "evidence\\qca\\2026-11-25\\oauth_verification_session.json",
+      "bytes": 8915,
+      "sha256": "12c57cdde04a1986a12ba93f4e710f9d682a0414c6dbff88429fa64e5dcf0e75",
+      "parse_status": "json_ok",
+      "parse_error": null
+    },
+    {
+      "path": "evidence\\qca\\2026-11-25\\post_update_config_verification.json",
+      "bytes": 4861,
+      "sha256": "8ae31dd624cd82c14400723dfbce871f318b5300731b9ba69df56696278a28d3",
+      "parse_status": "json_ok",
+      "parse_error": null
+    },
+    {
+      "path": "evidence\\qca\\2026-11-25\\schedule_runs_metadata.jsonl",
+      "bytes": 32763,
+      "sha256": "ec26a035ef2d1ff5be837fc0d7f31ac87ac319bb161fd1461bf52dce111956db",
+      "parse_status": "jsonl_ok",
+      "parse_error": null
+    },
+    {
+      "path": "evidence\\qca\\2026-11-25\\schedules.json",
+      "bytes": 7777,
+      "sha256": "6cf64b6e49c4508436ee5f62d80fbd0c0befc6b799636adec782b430a6b48827",
+      "parse_status": "json_ok",
+      "parse_error": null
+    },
+    {
+      "path": "evidence\\qca\\2026-11-25\\sessions_recent.json",
+      "bytes": 33331,
+      "sha256": "ddb2a29bf9918556c7d2e81ce78567dc5ff1b443e59e1864f4541e16ad69194d",
+      "parse_status": "json_ok",
+      "parse_error": null
+    },
+    {
+      "path": "evidence\\qca\\2026-11-25\\successful_run_session_pairs.json",
+      "bytes": 11114,
+      "sha256": "2e2c231d2da57046a8d6dba158225f52035e76298f783c1b5355ac6642c2ce22",
+      "parse_status": "json_ok",
+      "parse_error": null
+    },
+    {
+      "path": "evidence\\qca\\2026-11-25\\templates.json",
+      "bytes": 3487,
+      "sha256": "617a1a2beeca3216540a263efed55b47e307138412530773524693582d8102e2",
+      "parse_status": "json_ok",
+      "parse_error": null
+    },
+    {
+      "path": "evidence\\qca\\2026-11-25\\workspace_summary.json",
+      "bytes": 1132,
+      "sha256": "6cc89c67d3851cbf280a80430f6a4e462f1e32363adf96635d9bbde1f53678f6",
+      "parse_status": "json_ok",
+      "parse_error": null
+    }
+  ],
+  "checks": {
+    "all_json_and_jsonl_parsed": true,
+    "secret_pattern_scan_passed": true,
+    "old_account_id_absent": true,
+    "violations": []
+  },
+  "notes": [
+    "Manifest excludes itself to avoid self-referential checksum.",
+    "Original export and new post-update/local evidence are covered.",
+    "No runtime result was fabricated; partial success and billing failure remain explicit."
+  ]
+}

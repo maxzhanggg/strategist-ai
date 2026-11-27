@@ -1,0 +1,47 @@
+{
+  "version": "2.4.0",
+  "account_id": "5857187",
+  "sizing": {
+    "position_ref_usd": 40000,
+    "scale_min": 0.5,
+    "scale_max": 3,
+    "suggested_position_pct": 4,
+    "max_position_pct": 20,
+    "max_total_exposure_pct": 80,
+    "internal_stock_etf_notional_cap_usd": 40000,
+    "official_daily_fill_order_cap": 200,
+    "official_daily_fill_count_rule": "DISTINCT_ORDER_ID_WITH_CUM_QTY_GT_ZERO_PER_ET_DAY",
+    "official_daily_fill_fail_closed": true,
+    "official_max_open_positions": 100,
+    "official_single_stock_exposure_pct": 40,
+    "official_min_stock_price_usd": 1,
+    "official_min_market_cap_usd": 500000000,
+    "official_trading_hours_et": "04:00-20:00",
+    "official_rules_source": "https://moomoo-qoder-ai-trading-96f7yf4o51w.qoder.website/",
+    "official_rules_verified_on": "2026-11-27"
+  },
+  "etf": {
+    "scalp_tp_pct": 1.5,
+    "scalp_sl_pct": 1.5,
+    "time_stop_min": 11,
+    "runner_activation_pct": 2,
+    "runner_trail_pct": 2
+  },
+  "option": {
+    "multiplier": 100,
+    "partial_tp_pct": 10,
+    "partial_fraction": 0.5,
+    "runner_trail_pct": 8,
+    "disaster_sl_pct": 10,
+    "primary_stop": "UNDERLYING_THESIS_LEVEL"
+  },
+  "risk": {
+    "daily_target_pct": 15,
+    "drawdown_halt_pct": 10,
+    "force_flat_et": "15:50",
+    "cooldown_after_2_stops_min": 10,
+    "episode_cumulative_entry_pct_nav": 80,
+    "episode_loss_pct_nav": 10,
+    "suggested_size_pct": [2, 4]
+  }
+}

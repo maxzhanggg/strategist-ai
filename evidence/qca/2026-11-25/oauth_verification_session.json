@@ -1,0 +1,202 @@
+{
+  "evidence_class": "authentic_api_derived_metadata",
+  "schema_version": "1.0",
+  "retrieved_at": "2026-11-25T06:19:44Z",
+  "retrieval_window_utc": {
+    "start": "2026-11-25T06:17:47Z",
+    "end": "2026-11-25T06:19:44Z"
+  },
+  "source": {
+    "service": "Qoder Cloud Agents MCP",
+    "tools": [
+      "mcp__plugin_qoder-cloud-agents_qca__get_forward_session",
+      "mcp__plugin_qoder-cloud-agents_qca__list_forward_session_events"
+    ],
+    "session_id": "sess_00wivumfraxohwkj3jwr",
+    "event_request": {
+      "session_id": "sess_00wivumfraxohwkj3jwr",
+      "include_thinking": false,
+      "include_tool_calls": false,
+      "limit": 100,
+      "order": "asc"
+    },
+    "status_code": 200,
+    "has_more": false
+  },
+  "selection_policy": "Session metadata plus all 16 returned event identities and timestamps. User and agent message text is copied verbatim; the nested agent snapshot in session.updated is reduced to non-sensitive identifiers. Thinking and tool-call payloads were not requested.",
+  "completeness": "All events returned by this point-in-time request. This is not a claim about unreturned, expired, or independently verified brokerage records.",
+  "authenticity_note": "The account values below are the cloud agent's recorded API-derived report. This export did not independently query Moomoo or place any order.",
+  "event_count": 16,
+  "event_counts_by_type": {
+    "session.updated": 1,
+    "session.status_running": 1,
+    "session.thread_status_running": 1,
+    "user.message": 1,
+    "span.model_request_start": 4,
+    "span.model_request_end": 4,
+    "agent.message": 1,
+    "session.thread_status_idle": 1,
+    "session.usage": 1,
+    "session.status_idle": 1
+  },
+  "session": {
+    "source_resource_id": "sess_00wivumfraxohwkj3jwr",
+    "id": "sess_00wivumfraxohwkj3jwr",
+    "title": "OAuth账户只读核验",
+    "type": "session",
+    "status": "idle",
+    "source_type": "api",
+    "identity_id": "idn_683e075e576559731243ff64",
+    "created_at": "2026-11-25T03:25:46Z",
+    "updated_at": "2026-11-25T03:25:46Z",
+    "archived_at": null,
+    "incremental_streaming_enabled": false,
+    "metadata": {"source": "oauth-account-verification"},
+    "resources": [],
+    "template": {"id": "tmpl_07cf25f8a0e35cdf67592774", "model": "qmodel_latest", "name": "军师AI协调者", "type": "template", "version": 6},
+    "stats": {"active_seconds": 24, "duration_seconds": 10356},
+    "usage": {"credits": 12.25, "model_credits": 12.17, "sandbox_runtime_credits": 0.07, "total_credits": 12.25}
+  },
+  "events": [
+    {
+      "source_resource_id": "evt_00wivun8ym77k9dgo99h",
+      "id": "evt_00wivun8ym77k9dgo99h",
+      "session_id": "sess_00wivumfraxohwkj3jwr",
+      "type": "session.updated",
+      "processed_at": "2026-11-25T03:25:46.583968043Z",
+      "agent_snapshot": {"id": "agent_00wflglzov8cg3wz53x9", "name": "军师AI协调者", "version": 7},
+      "payload_exported": false,
+      "omitted_payload_fields": ["agent"]
+    },
+    {
+      "source_resource_id": "evt_00wivunrwchkw8uz25v5",
+      "id": "evt_00wivunrwchkw8uz25v5",
+      "session_id": "sess_00wivumfraxohwkj3jwr",
+      "type": "session.status_running",
+      "processed_at": "2026-11-25T03:25:46.840230171Z"
+    },
+    {
+      "source_resource_id": "evt_00wivunrwchkx0523sqz",
+      "id": "evt_00wivunrwchkx0523sqz",
+      "session_id": "sess_00wivumfraxohwkj3jwr",
+      "session_thread_id": "sthr_00wivumwc4oaow9ah6fn",
+      "type": "session.thread_status_running",
+      "processed_at": "2026-11-25T03:25:46.840230171Z"
+    },
+    {
+      "source_resource_id": "evt_00wivunpgy1hc7pcn6x7",
+      "id": "evt_00wivunpgy1hc7pcn6x7",
+      "session_id": "sess_00wivumfraxohwkj3jwr",
+      "type": "user.message",
+      "processed_at": "2026-11-25T03:25:46.840230171Z",
+      "content": [
+        {"type": "text", "text": "只做一次只读账户核验：调用 moomoo 账户资产/账户信息工具，报告实际 accid/账户ID、币种和现金或净资产。不要下单、撤单或修改任何设置。若工具无权限，直接报告错误。"}
+      ]
+    },
+    {
+      "source_resource_id": "evt_00wivunqse41ua4p158q",
+      "id": "evt_00wivunqse41ua4p158q",
+      "session_id": "sess_00wivumfraxohwkj3jwr",
+      "type": "span.model_request_start",
+      "processed_at": "2026-11-25T03:25:46.856475666Z"
+    },
+    {
+      "source_resource_id": "evt_00wivuztfrgn4wa685u5",
+      "id": "evt_00wivuztfrgn4wa685u5",
+      "session_id": "sess_00wivumfraxohwkj3jwr",
+      "model_request_start_id": "evt_00wivunqse41ua4p158q",
+      "type": "span.model_request_end",
+      "processed_at": "2026-11-25T03:25:53.099744Z",
+      "is_error": false,
+      "model_usage": {"credits": 10.4}
+    },
+    {
+      "source_resource_id": "evt_00wivv1r7vxtt6946yfq",
+      "id": "evt_00wivv1r7vxtt6946yfq",
+      "session_id": "sess_00wivumfraxohwkj3jwr",
+      "type": "span.model_request_start",
+      "processed_at": "2026-11-25T03:25:54.112842102Z"
+    },
+    {
+      "source_resource_id": "evt_00wivv79tcwe8n2ubii4",
+      "id": "evt_00wivv79tcwe8n2ubii4",
+      "session_id": "sess_00wivumfraxohwkj3jwr",
+      "model_request_start_id": "evt_00wivv1r7vxtt6946yfq",
+      "type": "span.model_request_end",
+      "processed_at": "2026-11-25T03:25:56.961669Z",
+      "is_error": false,
+      "model_usage": {"credits": 0.55}
+    },
+    {
+      "source_resource_id": "evt_00wivv93zo8htuu8gmub",
+      "id": "evt_00wivv93zo8htuu8gmub",
+      "session_id": "sess_00wivumfraxohwkj3jwr",
+      "type": "span.model_request_start",
+      "processed_at": "2026-11-25T03:25:57.930610584Z"
+    },
+    {
+      "source_resource_id": "evt_00wivvk3dkhs0dq2ffev",
+      "id": "evt_00wivvk3dkhs0dq2ffev",
+      "session_id": "sess_00wivumfraxohwkj3jwr",
+      "model_request_start_id": "evt_00wivv93zo8htuu8gmub",
+      "type": "span.model_request_end",
+      "processed_at": "2026-11-25T03:26:03.616187Z",
+      "is_error": false,
+      "model_usage": {"credits": 0.59}
+    },
+    {
+      "source_resource_id": "evt_00wivvmyqdiblwssmuoh",
+      "id": "evt_00wivvmyqdiblwssmuoh",
+      "session_id": "sess_00wivumfraxohwkj3jwr",
+      "type": "span.model_request_start",
+      "processed_at": "2026-11-25T03:26:05.120695649Z"
+    },
+    {
+      "source_resource_id": "evt_00wivvs29xcsg05zyuaz",
+      "id": "evt_00wivvs29xcsg05zyuaz",
+      "session_id": "sess_00wivumfraxohwkj3jwr",
+      "type": "agent.message",
+      "processed_at": "2026-11-25T03:26:11.416368Z",
+      "content": [
+        {"type": "text", "text": "只读核验完成，未执行任何交易操作。\n\n**账户核验结果（API 实际返回）**\n\n| 项目 | 值 |\n|---|---|\n| 账户ID (acc_id) | **5857187** |\n| 账户名称 | Moomoo x Qoder AI Paper Trading Agent Challenge |\n| 账户类型 | 模拟盘（account_type=2，market_id=100 美股融资） |\n| 币种 | USD（API 未显式返回币种字段，按美股融资盘推断） |\n| 现金 (balance) | **187,462.536** |\n| 净资产 (total_asset) | **187,462.536** |\n| 持仓市值 (mv) | 0（当前空仓） |\n| 冻结 (hold) | 0 |\n| 最大购买力 | 374,925.072（约2倍杠杆） |\n| 已实现/浮动盈亏 | null [数据不可用] |\n\n**权限说明**\n- `account_authorized_trd_accs`（实盘授权账户列表）：**Forbidden，无权限**，如实报告。\n- `sim_trade_account_list` 与 `sim_trade_cash_info`：调用成功。\n- 模拟账户列表另有 7 个普通纸面账户（HK/SG/JP/期货/US/KR），本次比赛账户为 5857187。\n\n已 append 审计记录至 decisions.jsonl。"}
+      ]
+    },
+    {
+      "source_resource_id": "evt_00wivvz4fl91c9a2dxl9",
+      "id": "evt_00wivvz4fl91c9a2dxl9",
+      "session_id": "sess_00wivumfraxohwkj3jwr",
+      "model_request_start_id": "evt_00wivvmyqdiblwssmuoh",
+      "type": "span.model_request_end",
+      "processed_at": "2026-11-25T03:26:11.416368Z",
+      "is_error": false,
+      "model_usage": {"credits": 0.62}
+    },
+    {
+      "source_resource_id": "evt_00wivvz4zkfsw5zbctlv",
+      "id": "evt_00wivvz4zkfsw5zbctlv",
+      "session_id": "sess_00wivumfraxohwkj3jwr",
+      "session_thread_id": "sthr_00wivumwc4oaow9ah6fn",
+      "type": "session.thread_status_idle",
+      "processed_at": "2026-11-25T03:26:11.416368Z",
+      "stop_reason": {"type": "end_turn"}
+    },
+    {
+      "source_resource_id": "evt_00wivvz74zaio9cek22p",
+      "id": "evt_00wivvz74zaio9cek22p",
+      "session_id": "sess_00wivumfraxohwkj3jwr",
+      "type": "session.usage",
+      "processed_at": "2026-11-25T03:26:11.416368Z",
+      "model_credits": 12.17,
+      "sandbox_runtime_credits": 0.07,
+      "total_credits": 12.25
+    },
+    {
+      "source_resource_id": "evt_00wivvz3e4ruopobo8pz",
+      "id": "evt_00wivvz3e4ruopobo8pz",
+      "session_id": "sess_00wivumfraxohwkj3jwr",
+      "type": "session.status_idle",
+      "processed_at": "2026-11-25T03:26:11.416368Z",
+      "stop_reason": {"type": "end_turn"}
+    }
+  ]
+}

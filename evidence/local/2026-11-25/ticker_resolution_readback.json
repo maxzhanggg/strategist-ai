@@ -1,0 +1,60 @@
+{
+  "record_type": "moomoo_ticker_resolution_readback",
+  "captured_at_utc": "2026-11-25T09:54:34.906Z",
+  "account_id": "5857187",
+  "scope": "read-only market data; no trading call",
+  "cli_capability": {
+    "command": "moomoo ticker <symbol> --num <1-750> [--period NORMAL|BEFORE|AFTER|OVERNIGHT]",
+    "data": "latest tick-by-tick trades with price, time, sequence, volume, direction and tick type",
+    "historical_pagination_exposed": false,
+    "periods": [
+      "NORMAL",
+      "BEFORE",
+      "AFTER",
+      "OVERNIGHT"
+    ],
+    "default_period_behavior": "Without --period, pre-market requests can return the prior NORMAL-session tape; production selects the period from the ET market phase."
+  },
+  "checks": [
+    {
+      "symbol": "US.QQQ",
+      "status": "ok",
+      "period": "BEFORE",
+      "count": 20,
+      "first_time": 1795600461814,
+      "last_time": 1795600472920,
+      "buy_volume": 13.26,
+      "sell_volume": 2,
+      "neutral_volume": 87.39541
+    },
+    {
+      "symbol": "US.QQQ261125C638000",
+      "status": "ok_empty",
+      "period": "BEFORE",
+      "count": 0,
+      "first_time": null,
+      "last_time": null,
+      "buy_volume": 0,
+      "sell_volume": 0,
+      "neutral_volume": 0
+    }
+  ],
+  "prior_normal_period_check": {
+    "captured_at_utc": "2026-11-25T09:36:46.033Z",
+    "symbol": "US.QQQ261125C638000",
+    "period": "NORMAL",
+    "count": 20,
+    "first_time": 1795554826643,
+    "last_time": 1795554897814,
+    "buy_volume": 19,
+    "sell_volume": 32,
+    "neutral_volume": 10,
+    "note": "Verified that the tested option exposes latest tick records; this was the prior NORMAL-session tape, not a historical tick archive."
+  },
+  "conclusion": {
+    "live_recent_ticks": "QQQ returned current BEFORE-period ticks. The tested option returned no BEFORE-period ticks in this check; its latest-tick capability was verified earlier, but current option tick availability is not established here.",
+    "period_aware_ticks": "The BEFORE-period check returned current pre-market QQQ ticks; freshness is still evaluated from the latest tick timestamp and remains fail-closed.",
+    "historical_tick_backfill": "Not available through the inspected ticker command; saved historical models remain K-line based",
+    "one_second_bars": "Aggregated OHLCV, not a substitute for tick sequence when tick data is available"
+  }
+}

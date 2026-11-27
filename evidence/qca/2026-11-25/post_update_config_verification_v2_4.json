@@ -1,0 +1,162 @@
+{
+  "record_type": "qca_post_update_configuration_readback",
+  "captured_at_utc": "2026-11-25T08:30:26Z",
+  "source": "live QCA MCP get/list readbacks and local test/build commands",
+  "workspace_id": "ws_00vvwe3fbmscgli9n58s",
+  "account_id": "5857187",
+  "policy_version": "2.4.0",
+  "configuration_status": "verified",
+  "runtime_status": "no cloud trading run performed; configuration only",
+  "coordinator_template": {
+    "id": "tmpl_07cf25f8a0e35cdf67592774",
+    "name": "军师AI协调者",
+    "system_version": "v9",
+    "updated_at": "2026-11-25T08:14:35Z",
+    "skills": [],
+    "system_is_sole_rule_source": true,
+    "multiagent": {
+      "type": "coordinator",
+      "quant_agent": {"id": "agent_00wflfps12sxs2o560ap", "version": 6},
+      "risk_agent": {"id": "agent_00wflfq3h3cowgic0kji", "version": 5}
+    },
+    "mcp_default_policy": "always_deny",
+    "order_tools_available": false,
+    "workflow": "PRE_MARKET_ADVISOR_THEN_MANUAL_ETFS_STOCKS; POST_OPEN_CLICK_ONLY_QQQ_SPY_OPTIONS",
+    "episode_policy": {
+      "cumulative_entry_pct_nav": 80,
+      "cumulative_realized_loss_pct_nav": 10,
+      "cooldown_after_2_stops_min": 10,
+      "flat_inventory_resets_episode": false
+    }
+  },
+  "quant_agent": {
+    "id": "agent_00wflfps12sxs2o560ap",
+    "version": 6,
+    "updated_at": "2026-11-25T08:13:16Z",
+    "skills": [],
+    "mcp_default_policy": "always_deny",
+    "order_tools_available": false,
+    "cadence": "CLICK_ONLY"
+  },
+  "risk_agent": {
+    "id": "agent_00wflfq3h3cowgic0kji",
+    "version": 5,
+    "updated_at": "2026-11-25T08:13:16Z",
+    "skills": [],
+    "mcp_default_policy": "always_deny",
+    "order_tools_available": false
+  },
+  "quant_click_template": {
+    "id": "tmpl_98cad6edb3aa442af1a91cf7",
+    "name": "量化点击建模（无定时）",
+    "system_version": "v2.4",
+    "updated_at": "2026-11-25T08:14:35Z",
+    "skills": [],
+    "mcp_default_policy": "always_deny",
+    "order_tools_available": false
+  },
+  "schedules": [
+    {"id": "sched_f6ab240df5804836bbfdc61a", "name": "盘前扫描v2", "trigger_type": "cron", "expression": "30 21 * * 1-5", "timezone": "Asia/Shanghai", "policy_version": "2.4.0", "next_run_at": "2026-11-25T13:30:00Z"},
+    {"id": "sched_727c65e69f8c93b4eed2e12c", "name": "量化巡逻（已停自动）", "trigger_type": "manual", "upcoming_runs_at": [], "policy_version": "2.4.0"},
+    {"id": "sched_8e2a321aef94e89a4bf40512", "name": "量化巡逻（已停自动）", "trigger_type": "manual", "upcoming_runs_at": [], "policy_version": "2.4.0"},
+    {"id": "sched_11742ec586ab2d81833fa516", "name": "风控巡逻（晚段）", "trigger_type": "cron", "expression": "0 22-23 * * 1-5", "timezone": "Asia/Shanghai", "policy_version": "2.4.0", "next_run_at": "2026-11-25T14:00:00Z"},
+    {"id": "sched_7e64690c152de206bea0f5d1", "name": "风控巡逻（凌晨段）", "trigger_type": "cron", "expression": "0 0-4 * * 2-6", "timezone": "Asia/Shanghai", "policy_version": "2.4.0", "next_run_at": "2026-11-25T16:00:00Z"},
+    {"id": "sched_13e7ffbcb6fb83a712d4c0bd", "name": "盘后复盘v2", "trigger_type": "cron", "expression": "30 5 * * 2-6", "timezone": "Asia/Shanghai", "policy_version": "2.4.0", "next_run_at": "2026-11-25T21:30:00Z"}
+  ],
+  "local_regression": {
+    "typescript_tests": {"passed": 35, "failed": 0},
+    "python_tests": {"passed": 8, "failed": 0},
+    "typecheck": "passed",
+    "production_build": "passed",
+    "dashboard_fixed_tsx_han_scan": "no matches",
+    "trading_api_called": false
+  },
+  "dashboard_runtime_verification": {
+    "verified_at_utc": "2026-11-25T08:55:57Z",
+    "production_browser_smoke": "passed",
+    "screenshot": "evidence/2026-11-25/dashboard_production_smoke.png",
+    "browser_console_errors": 0,
+    "account_readback": {"account_id": "5857187", "http_status": 200, "data_status": "LIVE", "net_assets": 187462.536, "open_positions": 0},
+    "news_readback": {"http_status": 200, "items": 20, "error": null},
+    "rate_limit_behavior": "Observed HTTP 200 DELAYED snapshots with retry countdown during broker throttling; stale NAV/positions cannot generate an options plan.",
+    "news_resilience": "Sequential broker searches, 30-second cache, in-flight collapse, cached/fresh merge and malformed-result normalization verified by regression tests.",
+    "fixed_dashboard_language": "English; dynamic news and Agent content remain source-language capable"
+  },
+  "data_resolution_verification": {
+    "verified_at_utc": "2026-11-25T09:52:17.572Z",
+    "underlying": "QQQ/SPY 1-second K-lines returned 370 bars each and are used by the click-only local engine",
+    "tick_tape": "QQQ/SPY latest ticks are used as a microstructure overlay, not historical tick backfill. Option tick availability is session- and contract-dependent; the latest pre-market BEFORE-period option check returned no ticks.",
+    "ticker_period_selection": "Runtime ticker requests select BEFORE/NORMAL/AFTER/OVERNIGHT from the ET market phase. The pre-market runtime check returned fresh BEFORE-period ticks instead of the prior NORMAL-session tape.",
+    "fallback": "None for QQQ/SPY click analysis. Missing or stale 1-second bars stop analysis instead of substituting 1-minute bars.",
+    "tested_option": "QQQ261125C638000 returned 0 one-second bars and 10 one-minute bars; a prior NORMAL-period capability check returned 20 latest ticks, while the latest pre-market BEFORE-period check returned 0",
+    "historical_tick_data": false,
+    "evidence": [
+      "evidence/local/2026-11-25/kline_resolution_readback.json",
+      "evidence/local/2026-11-25/ticker_resolution_readback.json",
+      "evidence/local/2026-11-25/quant_1s_runtime_verification.json"
+    ]
+  },
+  "independent_click_and_single_page_verification": {
+    "verified_at_utc": "2026-11-25T10:13:57.938Z",
+    "execution_called": false,
+    "isolated_1s_api": {
+      "QQQ": {"http_status": 200, "requested_symbols": ["QQQ"], "returned_symbols": ["QQQ"], "resolution": "1s", "bar_count": 370, "analyzed_price": 638.1, "analyzed_price_source": "LAST_FRESH_1S_BAR_CLOSE", "fallback": null, "signal": "WAIT"},
+      "SPY": {"http_status": 200, "requested_symbols": ["SPY"], "returned_symbols": ["SPY"], "resolution": "1s", "bar_count": 370, "analyzed_price": 718.78, "analyzed_price_source": "LAST_FRESH_1S_BAR_CLOSE", "fallback": null, "signal": "WAIT"},
+      "invalid_symbol": {"http_status": 400, "body": {"error": "symbol must be QQQ or SPY"}},
+      "evidence": "evidence/local/2026-11-25/isolated_1s_runtime_verification.json"
+    },
+    "single_page_layout": {
+      "viewport": {"width": 991, "height": 772},
+      "body_scroll": {"width": 991, "height": 772},
+      "root_scroll": {"width": 991, "height": 772},
+      "horizontal_page_scroll": false,
+      "vertical_page_scroll": false,
+      "columns": [
+        {"role": "positions_risk_clock", "x": 12, "width": 233, "height": 664},
+        {"role": "quant_and_trade", "x": 257, "width": 478, "height": 664},
+        {"role": "advisor_and_news", "x": 747, "width": 233, "height": 664}
+      ],
+      "analysis_buttons": ["Analyze QQQ", "Analyze SPY"],
+      "current_browser_console_errors": 0,
+      "screenshot": "evidence/2026-11-25/dashboard_single_page.png",
+      "structural_snapshot": "evidence/2026-11-25/dashboard_single_page_snapshot.txt"
+    },
+    "urls": {
+      "local": {"url": "http://127.0.0.1:3100", "http_status": 200},
+      "lan": {"url": "http://10.89.87.100:3100", "http_status": 200}
+    },
+    "notes": [
+      "QQQ and SPY remain separate UI states and separate force-refresh API requests.",
+      "Every post-open click requests fresh 1-second bars and models their last close; the live quote is display-only.",
+      "WAIT is expected in the pre-market verification window; no options plan or order was generated."
+    ]
+  },
+  "independent_model_audit": {
+    "status": "PASS",
+    "scope": "leg/order counts, reconstructed gross PnL, notional, holding medians, same-symbol episodes, raw order completeness and cache hashes",
+    "total_legs": 116,
+    "entry_day_counts": {"2026-11-20": 14, "2026-11-23": 23, "2026-11-24": 79, "2026-11-25": 0},
+    "day_2026_11_20": {"wins": 8, "losses": 6, "gross_pnl": -27403.80, "option_contracts": 3121, "entry_notional": 998443.40, "median_hold_seconds": 33},
+    "day_2026_11_24": {"wins": 62, "losses": 17, "gross_pnl": 15611.66, "option_gross_pnl": 14667.30, "stock_etf_gross_pnl": 944.36, "entry_notional": 439626.48, "median_hold_seconds": 126},
+    "raw_unique_orders": 244,
+    "raw_filled_orders": 188,
+    "raw_fills_by_et_update_day": {"2026-11-20": 26, "2026-11-23": 38, "2026-11-24": 124},
+    "analysis_files_byte_identical": true,
+    "analysis_unique_orders": 219,
+    "analysis_filled_orders": 169,
+    "missing_p639_orders": 25,
+    "missing_p639_fills": 19,
+    "sha256": {
+      "analysis/klines_1min.json": "12ae804030a024131c47dd36446525bfa39b226fa54ab3331269790f7ec12be2",
+      "analysis/opt_klines_1min.json": "bd615b6e8a6e33b8bfadb645d0ae9e73f0c84d9ca0de6a68d1f6305d7cb2e3de",
+      "analysis/legs_5857187.json": "045aa974975d157715e566aedf4f5088e2ccd9db81095f6a31462e783bf66e1a"
+    },
+    "not_independently_recomputed": ["MFE/MAE", "counterfactual strategy results", "FIFO reconciliation", "NAV performance"]
+  },
+  "notes": [
+    "Historical evidence was not rewritten.",
+    "No order, cancellation, amendment, confirmation or close-all operation was performed.",
+    "No credential, token, callback URL, Vault value or environment-file content is included.",
+    "The local Dashboard remains authoritative for persistent episode execution state; cloud agents must mark unavailable state conservatively."
+  ]
+}

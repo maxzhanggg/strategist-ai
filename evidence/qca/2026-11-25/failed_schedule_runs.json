@@ -1,0 +1,252 @@
+{
+  "evidence_class": "authentic_api_derived_metadata",
+  "schema_version": "1.0",
+  "retrieved_at": "2026-11-25T06:19:44Z",
+  "retrieval_window_utc": {
+    "start": "2026-11-25T06:17:47Z",
+    "end": "2026-11-25T06:19:44Z"
+  },
+  "source": {
+    "service": "Qoder Cloud Agents MCP",
+    "tool": "mcp__plugin_qoder-cloud-agents_qca__list_forward_schedule_runs",
+    "request": {
+      "identity_id": "idn_683e075e576559731243ff64",
+      "limit": 100,
+      "order": "desc"
+    },
+    "status_code": 200,
+    "has_more": false
+  },
+  "selection_policy": "Every failed run returned by the listing, with exact API error type and message. No failure is hidden or replaced by a success.",
+  "completeness": "All 11 failed records returned at retrieval time; point-in-time only, not a historical completeness claim.",
+  "count": 11,
+  "status_counts": {
+    "failed": 11
+  },
+  "failure_class_counts": {
+    "session_creation_failed": 11,
+    "idempotency_key_conflict_http_409": 11
+  },
+  "items": [
+    {
+      "source_resource_id": "srun_b557adbd4b472623a7aad9e3",
+      "schedule_id": "sched_13e7ffbcb6fb83a712d4c0bd",
+      "template_id": "tmpl_07cf25f8a0e35cdf67592774",
+      "session_id": null,
+      "status": "failed",
+      "attempt": 1,
+      "created_at": "2026-11-24T21:30:00Z",
+      "triggered_at": "2026-11-24T21:30:00Z",
+      "started_at": "2026-11-24T21:30:06Z",
+      "completed_at": "2026-11-24T21:30:07Z",
+      "duration_ms": 49,
+      "error": {
+        "type": "session_creation_failed",
+        "message": "create or bind schedule session failed: conflict: cas error: status=409 type=invalid_request_error code= message=Idempotency key already used for this path."
+      },
+      "error_message": "create or bind schedule session failed: conflict: cas error: status=409 type=invalid_request_error code= message=Idempotency key already used for this path.",
+      "idempotency_conflict": true,
+      "http_status_from_message": 409
+    },
+    {
+      "source_resource_id": "srun_b7080908fb5fa0c260e8e939",
+      "schedule_id": "sched_7e64690c152de206bea0f5d1",
+      "template_id": "tmpl_07cf25f8a0e35cdf67592774",
+      "session_id": null,
+      "status": "failed",
+      "attempt": 1,
+      "created_at": "2026-11-24T20:00:00Z",
+      "triggered_at": "2026-11-24T20:00:00Z",
+      "started_at": "2026-11-24T20:00:08Z",
+      "completed_at": "2026-11-24T20:00:08Z",
+      "duration_ms": 43,
+      "error": {
+        "type": "session_creation_failed",
+        "message": "create or bind schedule session failed: conflict: cas error: status=409 type=invalid_request_error code= message=Idempotency key already used for this path."
+      },
+      "error_message": "create or bind schedule session failed: conflict: cas error: status=409 type=invalid_request_error code= message=Idempotency key already used for this path.",
+      "idempotency_conflict": true,
+      "http_status_from_message": 409
+    },
+    {
+      "source_resource_id": "srun_c6837292b2a9e2f1bf58e1ea",
+      "schedule_id": "sched_8e2a321aef94e89a4bf40512",
+      "template_id": "tmpl_98cad6edb3aa442af1a91cf7",
+      "session_id": null,
+      "status": "failed",
+      "attempt": 1,
+      "created_at": "2026-11-24T20:00:00Z",
+      "triggered_at": "2026-11-24T20:00:00Z",
+      "started_at": "2026-11-24T20:00:08Z",
+      "completed_at": "2026-11-24T20:00:08Z",
+      "duration_ms": 42,
+      "error": {
+        "type": "session_creation_failed",
+        "message": "create or bind schedule session failed: conflict: cas error: status=409 type=invalid_request_error code= message=Idempotency key already used for this path."
+      },
+      "error_message": "create or bind schedule session failed: conflict: cas error: status=409 type=invalid_request_error code= message=Idempotency key already used for this path.",
+      "idempotency_conflict": true,
+      "http_status_from_message": 409
+    },
+    {
+      "source_resource_id": "srun_c541d66bb1262c5018af820e",
+      "schedule_id": "sched_7e64690c152de206bea0f5d1",
+      "template_id": "tmpl_07cf25f8a0e35cdf67592774",
+      "session_id": null,
+      "status": "failed",
+      "attempt": 1,
+      "created_at": "2026-11-24T19:00:00Z",
+      "triggered_at": "2026-11-24T19:00:00Z",
+      "started_at": "2026-11-24T19:00:06Z",
+      "completed_at": "2026-11-24T19:00:07Z",
+      "duration_ms": 43,
+      "error": {
+        "type": "session_creation_failed",
+        "message": "create or bind schedule session failed: conflict: cas error: status=409 type=invalid_request_error code= message=Idempotency key already used for this path."
+      },
+      "error_message": "create or bind schedule session failed: conflict: cas error: status=409 type=invalid_request_error code= message=Idempotency key already used for this path.",
+      "idempotency_conflict": true,
+      "http_status_from_message": 409
+    },
+    {
+      "source_resource_id": "srun_ec29a81702bab2b8f16df4e1",
+      "schedule_id": "sched_7e64690c152de206bea0f5d1",
+      "template_id": "tmpl_07cf25f8a0e35cdf67592774",
+      "session_id": null,
+      "status": "failed",
+      "attempt": 1,
+      "created_at": "2026-11-24T18:00:00Z",
+      "triggered_at": "2026-11-24T18:00:00Z",
+      "started_at": "2026-11-24T18:00:07Z",
+      "completed_at": "2026-11-24T18:00:07Z",
+      "duration_ms": 22,
+      "error": {
+        "type": "session_creation_failed",
+        "message": "create or bind schedule session failed: conflict: cas error: status=409 type=invalid_request_error code= message=Idempotency key already used for this path."
+      },
+      "error_message": "create or bind schedule session failed: conflict: cas error: status=409 type=invalid_request_error code= message=Idempotency key already used for this path.",
+      "idempotency_conflict": true,
+      "http_status_from_message": 409
+    },
+    {
+      "source_resource_id": "srun_3d0a5c0f459305e1ebfcbf73",
+      "schedule_id": "sched_8e2a321aef94e89a4bf40512",
+      "template_id": "tmpl_98cad6edb3aa442af1a91cf7",
+      "session_id": null,
+      "status": "failed",
+      "attempt": 1,
+      "created_at": "2026-11-24T18:00:00Z",
+      "triggered_at": "2026-11-24T18:00:00Z",
+      "started_at": "2026-11-24T18:00:08Z",
+      "completed_at": "2026-11-24T18:00:09Z",
+      "duration_ms": 40,
+      "error": {
+        "type": "session_creation_failed",
+        "message": "create or bind schedule session failed: conflict: cas error: status=409 type=invalid_request_error code= message=Idempotency key already used for this path."
+      },
+      "error_message": "create or bind schedule session failed: conflict: cas error: status=409 type=invalid_request_error code= message=Idempotency key already used for this path.",
+      "idempotency_conflict": true,
+      "http_status_from_message": 409
+    },
+    {
+      "source_resource_id": "srun_019f1689234ce69d2fe09163",
+      "schedule_id": "sched_8e2a321aef94e89a4bf40512",
+      "template_id": "tmpl_98cad6edb3aa442af1a91cf7",
+      "session_id": null,
+      "status": "failed",
+      "attempt": 1,
+      "created_at": "2026-11-24T17:45:00Z",
+      "triggered_at": "2026-11-24T17:45:00Z",
+      "started_at": "2026-11-24T17:45:06Z",
+      "completed_at": "2026-11-24T17:45:07Z",
+      "duration_ms": 47,
+      "error": {
+        "type": "session_creation_failed",
+        "message": "create or bind schedule session failed: conflict: cas error: status=409 type=invalid_request_error code= message=Idempotency key already used for this path."
+      },
+      "error_message": "create or bind schedule session failed: conflict: cas error: status=409 type=invalid_request_error code= message=Idempotency key already used for this path.",
+      "idempotency_conflict": true,
+      "http_status_from_message": 409
+    },
+    {
+      "source_resource_id": "srun_3efff324fca5544d7efcd804",
+      "schedule_id": "sched_8e2a321aef94e89a4bf40512",
+      "template_id": "tmpl_98cad6edb3aa442af1a91cf7",
+      "session_id": null,
+      "status": "failed",
+      "attempt": 1,
+      "created_at": "2026-11-24T17:30:00Z",
+      "triggered_at": "2026-11-24T17:30:00Z",
+      "started_at": "2026-11-24T17:30:08Z",
+      "completed_at": "2026-11-24T17:30:08Z",
+      "duration_ms": 22,
+      "error": {
+        "type": "session_creation_failed",
+        "message": "create or bind schedule session failed: conflict: cas error: status=409 type=invalid_request_error code= message=Idempotency key already used for this path."
+      },
+      "error_message": "create or bind schedule session failed: conflict: cas error: status=409 type=invalid_request_error code= message=Idempotency key already used for this path.",
+      "idempotency_conflict": true,
+      "http_status_from_message": 409
+    },
+    {
+      "source_resource_id": "srun_2174863a3b757b6146c1dfc3",
+      "schedule_id": "sched_7e64690c152de206bea0f5d1",
+      "template_id": "tmpl_07cf25f8a0e35cdf67592774",
+      "session_id": null,
+      "status": "failed",
+      "attempt": 1,
+      "created_at": "2026-11-24T17:00:00Z",
+      "triggered_at": "2026-11-24T17:00:00Z",
+      "started_at": "2026-11-24T17:00:07Z",
+      "completed_at": "2026-11-24T17:00:08Z",
+      "duration_ms": 42,
+      "error": {
+        "type": "session_creation_failed",
+        "message": "create or bind schedule session failed: conflict: cas error: status=409 type=invalid_request_error code= message=Idempotency key already used for this path."
+      },
+      "error_message": "create or bind schedule session failed: conflict: cas error: status=409 type=invalid_request_error code= message=Idempotency key already used for this path.",
+      "idempotency_conflict": true,
+      "http_status_from_message": 409
+    },
+    {
+      "source_resource_id": "srun_10dd68861e8ce37195f42693",
+      "schedule_id": "sched_8e2a321aef94e89a4bf40512",
+      "template_id": "tmpl_98cad6edb3aa442af1a91cf7",
+      "session_id": null,
+      "status": "failed",
+      "attempt": 1,
+      "created_at": "2026-11-24T17:00:00Z",
+      "triggered_at": "2026-11-24T17:00:00Z",
+      "started_at": "2026-11-24T17:00:07Z",
+      "completed_at": "2026-11-24T17:00:07Z",
+      "duration_ms": 48,
+      "error": {
+        "type": "session_creation_failed",
+        "message": "create or bind schedule session failed: conflict: cas error: status=409 type=invalid_request_error code= message=Idempotency key already used for this path."
+      },
+      "error_message": "create or bind schedule session failed: conflict: cas error: status=409 type=invalid_request_error code= message=Idempotency key already used for this path.",
+      "idempotency_conflict": true,
+      "http_status_from_message": 409
+    },
+    {
+      "source_resource_id": "srun_decf450825e2c5ba7a3b1a81",
+      "schedule_id": "sched_8e2a321aef94e89a4bf40512",
+      "template_id": "tmpl_98cad6edb3aa442af1a91cf7",
+      "session_id": null,
+      "status": "failed",
+      "attempt": 1,
+      "created_at": "2026-11-24T16:30:00Z",
+      "triggered_at": "2026-11-24T16:30:00Z",
+      "started_at": "2026-11-24T16:30:07Z",
+      "completed_at": "2026-11-24T16:30:08Z",
+      "duration_ms": 39,
+      "error": {
+        "type": "session_creation_failed",
+        "message": "create or bind schedule session failed: conflict: cas error: status=409 type=invalid_request_error code= message=Idempotency key already used for this path."
+      },
+      "error_message": "create or bind schedule session failed: conflict: cas error: status=409 type=invalid_request_error code= message=Idempotency key already used for this path.",
+      "idempotency_conflict": true,
+      "http_status_from_message": 409
+    }
+  ]
+}

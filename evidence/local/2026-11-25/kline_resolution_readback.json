@@ -1,0 +1,59 @@
+{
+  "record_type": "moomoo_kline_resolution_readback",
+  "captured_at_utc": "2026-11-25T09:25:12.214Z",
+  "account_id": "5857187",
+  "scope": "read-only market data; no order, cancellation, amendment, confirmation, or close-all call",
+  "cli_help": {
+    "kline_seconds": {"101": "1s", "105": "5s", "110": "10s", "115": "15s", "130": "30s", "145": "45s"},
+    "kline_regular": {"1": "1m"},
+    "kline_num_range": "1-370"
+  },
+  "checks": [
+    {
+      "name": "QQQ_1s",
+      "symbol": "US.QQQ",
+      "ktype": 101,
+      "requested_num": 370,
+      "status": "ok",
+      "count": 370,
+      "first_time_key": 1795553631000,
+      "last_time_key": 1795554000000
+    },
+    {
+      "name": "SPY_1s",
+      "symbol": "US.SPY",
+      "ktype": 101,
+      "requested_num": 370,
+      "status": "ok",
+      "count": 370,
+      "first_time_key": 1795553631000,
+      "last_time_key": 1795554000000
+    },
+    {
+      "name": "QQQ261125C638000_1s",
+      "symbol": "US.QQQ261125C638000",
+      "ktype": 101,
+      "requested_num": 10,
+      "status": "ok",
+      "count": 0,
+      "first_time_key": null,
+      "last_time_key": null
+    },
+    {
+      "name": "QQQ261125C638000_1m",
+      "symbol": "US.QQQ261125C638000",
+      "ktype": 1,
+      "requested_num": 10,
+      "status": "ok",
+      "count": 10,
+      "first_time_key": 1795554360000,
+      "last_time_key": 1795554900000
+    }
+  ],
+  "conclusion": {
+    "underlying_1s": "QQQ and SPY returned 370 real 1-second bars",
+    "tested_option_1s": "The tested QQQ 0DTE contract returned zero 1-second bars",
+    "tested_option_1m": "The same contract returned ten 1-minute bars",
+    "tick_data": "1-second OHLCV is not tick data; separate live/recent tick data was verified in evidence/local/2026-11-25/ticker_resolution_readback.json"
+  }
+}

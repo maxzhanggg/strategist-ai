@@ -1,0 +1,62 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Position {
+  id            String   @id @default(cuid())
+  symbol        String
+  quantity      Int
+  entryPrice    Float
+  entryTime     DateTime @default(now())
+  exitPrice     Float?
+  exitTime      DateTime?
+  stopLoss      Float
+  takeProfit    Float
+  positionType  String
+  thesis        String?
+  thesisInvalidPrice Float?
+  mfe           Float    @default(0)
+  mae           Float    @default(0)
+  mfeTime       DateTime?
+  maeTime       DateTime?
+  exitReason    String?
+  exitCategory  String?
+  captureRatio  Float?
+  accountId     String
+  alerts        Alert[]
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+  @@index([symbol])
+  @@index([accountId])
+}
+
+model Alert {
+  id          String   @id @default(cuid())
+  positionId  String
+  position    Position @relation(fields: [positionId], references: [id])
+  level       String
+  type        String
+  message     String
+  acknowledged Boolean @default(false)
+  userAction   String?
+  createdAt   DateTime @default(now())
+  @@index([positionId])
+}
+
+model DecisionLog {
+  id          String   @id @default(cuid())
+  positionId  String?
+  eventType   String
+  decision    String
+  reasoning   String?
+  automated   Boolean  @default(false)
+  outcome     String?
+  pnl         Float?
+  timestamp   DateTime @default(now())
+  @@index([timestamp])
+}

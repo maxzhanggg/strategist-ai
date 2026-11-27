@@ -1,0 +1,33 @@
+{
+  "evidence_class": "authentic_api_derived_metadata",
+  "schema_version": "1.0",
+  "retrieved_at": "2026-11-25T06:19:44Z",
+  "retrieval_window_utc": {
+    "start": "2026-11-25T06:17:47Z",
+    "end": "2026-11-25T06:19:44Z"
+  },
+  "source": {
+    "service": "Qoder Cloud Agents MCP",
+    "tool": "mcp__plugin_qoder-cloud-agents_qca__list_accessible_workspaces",
+    "request": {},
+    "status_code": 200
+  },
+  "selection_policy": "All workspaces returned by the authenticated read-only listing; no fields inferred.",
+  "completeness": "Point-in-time API response only; not a claim of historical or future completeness.",
+  "count": 1,
+  "items": [
+    {
+      "source_resource_id": "ws_00vvwe3fbmscgli9n58s",
+      "workspace_id": "ws_00vvwe3fbmscgli9n58s",
+      "name": "Personal",
+      "type": "personal",
+      "can_write": true,
+      "is_default": true
+    }
+  ],
+  "operations_performed": "read_only",
+  "notes": [
+    "can_write describes the workspace permission returned by the API; no write operation was performed.",
+    "Forward tools support personal access only and were called without a workspace selector."
+  ]
+}

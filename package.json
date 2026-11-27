@@ -1,0 +1,42 @@
+{
+  "name": "strategist-ai",
+  "version": "2.4.0",
+  "private": true,
+  "description": "Manual-first AI trading workstation with Qoder Cloud Agents, deterministic risk controls, and a Moomoo paper-trading dashboard.",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "setup": "prisma generate && prisma db push",
+    "db:push": "prisma db push",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test tests/*.test.ts",
+    "test:python": "python -m unittest discover -s tests -p \"test_*.py\"",
+    "verify": "npm run typecheck && npm test && npm run test:python && npm run build"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.8.0",
+    "axios": "^1.6.5",
+    "class-variance-authority": "^0.7.0",
+    "clsx": "^2.1.0",
+    "date-fns": "^3.2.0",
+    "next": "^16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwind-merge": "^2.2.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "autoprefixer": "^10.0.1",
+    "postcss": "^8",
+    "prisma": "^5.8.0",
+    "tailwindcss": "^3.4.1",
+    "typescript": "^5"
+  }
+}

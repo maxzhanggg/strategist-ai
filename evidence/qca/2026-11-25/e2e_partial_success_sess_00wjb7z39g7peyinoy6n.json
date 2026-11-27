@@ -1,0 +1,58 @@
+{
+  "record_type": "qca_authentic_partial_success_e2e",
+  "session_id": "sess_00wjb7z39g7peyinoy6n",
+  "created_at": "2026-11-25T06:18:05Z",
+  "completed_at": "2026-11-25T06:21:35.649783Z",
+  "account_id": "5857187",
+  "purpose": "competition_e2e_read_only",
+  "template_snapshot": {
+    "id": "tmpl_07cf25f8a0e35cdf67592774",
+    "version": 6,
+    "note": "Historical snapshot; later corrected to coordinator v8 with quant v5 and risk v4."
+  },
+  "terminal_status": "idle_with_error",
+  "terminal_event_id": "evt_00wjbj9kqlszk5cd15n3",
+  "terminal_error": {
+    "type": "billing_error",
+    "message": "Qoder error 112",
+    "qoder_error_code": 112,
+    "retry_status": "exhausted"
+  },
+  "usage": {"credits": 63.21, "model_credits": 62.61, "sandbox_runtime_credits": 0.6},
+  "successful_read_only_work": {
+    "account": {
+      "account_id": 5857187,
+      "nav_usd": 187462.536,
+      "cash_usd": 187462.536,
+      "buying_power_usd": 374925.072,
+      "positions": 0
+    },
+    "quotes_read": ["QQQ", "SPY", "TQQQ", "SQQQ", "SPXL", "SPXS"],
+    "quant": {
+      "QQQ": {"regime": "RANDOM_WALK", "z": 1.87, "vr5": 0.935, "ou_half_life_min": 22.7, "signal": "WAIT"},
+      "SPY": {"regime": "RANDOM_WALK", "z": 2.349, "vr5": 0.98, "ou_half_life_min": 30.9, "signal": "WAIT"},
+      "wait_records_written": 6
+    },
+    "risk": {
+      "account_verdict": "PASS",
+      "plan_verdict": "APPROVE_WITH_CONDITIONS",
+      "audit_records_written": 2,
+      "detected_prompt_discrepancy": "Supplied +6% Runner for a $20,000 ETF was wider than the v2.3 formula result of +4%."
+    },
+    "coordinator_decision_record_appended": true
+  },
+  "order_tools_called": false,
+  "full_success": false,
+  "partial_success": true,
+  "known_historical_prompt_issue": {
+    "incorrect_value": "$20,000 ETF Runner +6%/+6%",
+    "canonical_value": "$20,000 ETF scale=2, Runner activation +4%, trail 4%",
+    "resolution": "Coordinator, quant patrol, all six schedules, local TypeScript/Python, and tests were corrected; this historical session remains unchanged."
+  },
+  "post_update_runtime_test": "Pending credit replenishment; no automatic retry was attempted.",
+  "notes": [
+    "Interim agent messages and child-thread idle events were not treated as final coordinator completion.",
+    "The terminal top-level session.error and session.status_idle(stop_reason=error) were retained as the authentic outcome.",
+    "No credential, token, callback URL, Vault value, or environment-file content is included."
+  ]
+}

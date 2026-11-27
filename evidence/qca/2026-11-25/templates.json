@@ -1,0 +1,83 @@
+{
+  "evidence_class": "authentic_api_derived_metadata",
+  "schema_version": "1.0",
+  "retrieved_at": "2026-11-25T06:19:44Z",
+  "retrieval_window_utc": {
+    "start": "2026-11-25T06:17:47Z",
+    "end": "2026-11-25T06:19:44Z"
+  },
+  "source": {
+    "service": "Qoder Cloud Agents MCP",
+    "tool": "mcp__plugin_qoder-cloud-agents_qca__list_forward_templates",
+    "request": {
+      "limit": 100
+    },
+    "status_code": 200,
+    "has_more": false
+  },
+  "selection_policy": "Selected non-sensitive metadata for every returned template. System prompts, environment variable values, file contents, repository details, MCP URLs, user IDs, and Vault values are omitted; Vault binding IDs and enabled flags are retained.",
+  "completeness": "All 2 records returned by the default listing at retrieval time. Archived templates may be excluded by the default API filter; no completeness claim is made.",
+  "count": 2,
+  "items": [
+    {
+      "source_resource_id": "tmpl_07cf25f8a0e35cdf67592774",
+      "id": "tmpl_07cf25f8a0e35cdf67592774",
+      "name": "军师AI协调者",
+      "description": "军师AI协调者：问答军师(v2统一skill)+QQQ/SPY量化子agent+独立风控审计子agent。只建议不执行。",
+      "type": "template",
+      "status": "active",
+      "model": "qmodel_latest",
+      "environment_id": "env_00vvwwvk67im955wyolf",
+      "created_at": "2026-11-25T01:44:58+08:00",
+      "updated_at": "2026-11-25T01:44:58+08:00",
+      "skills": [
+        {"skill_id": "skill_00whfyxfrhp1cs3i465e", "type": "custom", "version": "1795542251144911"},
+        {"skill_id": "skill_00wha8ecdawhtku8d9pr", "type": "custom", "version": "1795538392441074"}
+      ],
+      "multiagent": {
+        "type": "coordinator",
+        "agents": [
+          {"id": "agent_00wflfps12sxs2o560ap", "type": "agent", "version": 3},
+          {"id": "agent_00wflfq3h3cowgic0kji", "type": "agent", "version": 2}
+        ]
+      },
+      "mcp_server_names": ["moomoo"],
+      "enabled_builtin_tools": ["Bash", "Read", "Write", "Edit", "Glob", "Grep", "WebFetch", "WebSearch"],
+      "environment_variable_count": 0,
+      "file_binding_count": 0,
+      "github_repository_count": 0,
+      "vault_bindings": [
+        {"vault_id": "vault_00wfl26zpuyo178aiszi", "enabled": true}
+      ],
+      "system_prompt_exported": false,
+      "vault_values_exported": false
+    },
+    {
+      "source_resource_id": "tmpl_98cad6edb3aa442af1a91cf7",
+      "id": "tmpl_98cad6edb3aa442af1a91cf7",
+      "name": "量化巡逻",
+      "description": "QQQ/SPY量化巡逻专用（无协调开销，省credits）",
+      "type": "template",
+      "status": "active",
+      "model": "qmodel_latest",
+      "environment_id": "env_00vvwwvk67im955wyolf",
+      "created_at": "2026-11-25T01:03:36+08:00",
+      "updated_at": "2026-11-25T01:03:36+08:00",
+      "skills": [
+        {"skill_id": "skill_00wfleijxu4n49xkbhhu", "type": "custom", "version": "1795497999161008"},
+        {"skill_id": "skill_00wha8ecdawhtku8d9pr", "type": "custom", "version": "1795538392441074"}
+      ],
+      "multiagent": null,
+      "mcp_server_names": ["moomoo"],
+      "enabled_builtin_tools": ["Bash", "Read", "Write", "Glob", "Grep"],
+      "environment_variable_count": 0,
+      "file_binding_count": 0,
+      "github_repository_count": 0,
+      "vault_bindings": [
+        {"vault_id": "vault_00wfl26zpuyo178aiszi", "enabled": true}
+      ],
+      "system_prompt_exported": false,
+      "vault_values_exported": false
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "record_type": "moomoo_account_performance_capability_readback",
+  "captured_at_utc": "2026-11-25T09:36:46.033Z",
+  "authorization_rechecked_at_utc": "2026-11-25T09:56:48Z",
+  "account_id": "5857187",
+  "scope": "read-only CLI help, authorization status and account-data queries; no trading call",
+  "official_cli_surface": {
+    "account_commands": ["cash-logs", "funds", "list"],
+    "deal_commands": ["today", "history"],
+    "order_commands_include": ["detail", "fees", "history", "list"],
+    "cash_logs_exposed": true,
+    "historical_deals_exposed": true,
+    "order_fees_exposed": true,
+    "historical_nav_or_statement_command_exposed": false
+  },
+  "authorization_status": {
+    "quote": true,
+    "trade": false,
+    "quote_permissions": ["quote:read", "quote:write"]
+  },
+  "readback_results": {
+    "account_cash_logs": "PERMISSION_DENIED HTTP 403",
+    "deal_history": "PERMISSION_DENIED HTTP 403",
+    "order_fees_3299301": "PERMISSION_DENIED HTTP 403",
+    "mcp_account_cash_logs": "MCP tool invocation did not complete",
+    "mcp_account_order_fees": "MCP tool invocation did not complete"
+  },
+  "funds_snapshot_fields": [
+    "balance",
+    "hold",
+    "long_mv",
+    "max_power_long",
+    "mv",
+    "short_mv",
+    "total_asset"
+  ],
+  "order_history_fields_observed": [
+    "avg_fill_price",
+    "create_time",
+    "cum_qty",
+    "market",
+    "order_id",
+    "order_trade_time_type",
+    "order_type",
+    "price",
+    "qty",
+    "side",
+    "status",
+    "stock_name",
+    "symbol",
+    "update_time"
+  ],
+  "performance_status": "UNRECONCILED",
+  "blocking_reasons": [
+    "Current OAuth reports trade=false; cash logs, historical deals and order fees require permission not granted to this token",
+    "No historical NAV or official statement command was found in the inspected CLI surface",
+    "Current funds endpoint is a snapshot, not historical performance",
+    "Complete fee, fill, corporate-action, cash-flow and NAV reconciliation is still missing"
+  ],
+  "dashboard_daily_return_label": "Since first observation",
+  "notes": [
+    "The performance APIs exist; they are not missing from moomoo. The current readback is blocked by authorization.",
+    "A fresh OAuth grant with the required trade/account-data permission is needed before cash logs, deal history and fee queries can be used.",
+    "The daily baseline is the first valid NAV observed on the ET trading day, not official prior close or contest-start NAV.",
+    "No authorization URL, token, callback URL, client identity or environment-file content is recorded here."
+  ]
+}

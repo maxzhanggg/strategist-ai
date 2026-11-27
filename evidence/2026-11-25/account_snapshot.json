@@ -1,0 +1,17 @@
+{
+  "account_id": "5857187",
+  "observed_at_utc": "2026-11-25T04:07:55.261701+00:00",
+  "source": "moomoo CLI sim account funds (read-only)",
+  "funds": {
+    "balance": "187462.536",
+    "hold": "0",
+    "long_mv": "0",
+    "max_power_long": "374925.072",
+    "mv": "0",
+    "short_mv": "0",
+    "total_asset": "187462.536"
+  },
+  "positions_record_count": 15,
+  "nonzero_position_count": 0,
+  "nonzero_positions": []
+}

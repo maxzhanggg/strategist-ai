@@ -1,0 +1,157 @@
+{
+  "evidence_class": "authentic_api_derived_metadata",
+  "schema_version": "1.0",
+  "retrieved_at": "2026-11-25T06:19:44Z",
+  "retrieval_window_utc": {
+    "start": "2026-11-25T06:17:47Z",
+    "end": "2026-11-25T06:19:44Z"
+  },
+  "source": {
+    "service": "Qoder Cloud Agents MCP",
+    "tool": "mcp__plugin_qoder-cloud-agents_qca__list_agents",
+    "request": {
+      "workspace_id": "ws_00vvwe3fbmscgli9n58s",
+      "include_archived": true,
+      "limit": 100
+    },
+    "status_code": 200,
+    "has_more": false
+  },
+  "selection_policy": "Selected non-sensitive metadata for every returned agent. System prompts, MCP URLs, permission policies, and nested agent prompts are omitted.",
+  "completeness": "All 5 records returned at retrieval time; not a claim of historical completeness.",
+  "count": 5,
+  "status_counts": {
+    "active": 4,
+    "archived": 1
+  },
+  "items": [
+    {
+      "source_resource_id": "agent_00wflhn1go16olls4ten",
+      "id": "agent_00wflhn1go16olls4ten",
+      "name": "量化巡逻",
+      "description": "QQQ/SPY量化巡逻专用（无协调开销，省credits）",
+      "type": "agent",
+      "status": "active",
+      "model": "qmodel_latest",
+      "version": 4,
+      "created_at": "2026-11-24T05:18:56.198112Z",
+      "updated_at": "2026-11-24T16:42:18.234523Z",
+      "metadata": {
+        "created_by": "forward"
+      },
+      "skills": [
+        {"skill_id": "skill_00wfleijxu4n49xkbhhu", "type": "custom", "version": "1795497999161008"},
+        {"skill_id": "skill_00wha8ecdawhtku8d9pr", "type": "custom", "version": "1795538392441074"}
+      ],
+      "multiagent": null,
+      "mcp_server_names": ["moomoo"],
+      "enabled_builtin_tools": ["Bash", "Read", "Write", "Glob", "Grep"],
+      "system_prompt_exported": false
+    },
+    {
+      "source_resource_id": "agent_00wflglzov8cg3wz53x9",
+      "id": "agent_00wflglzov8cg3wz53x9",
+      "name": "军师AI协调者",
+      "description": "军师AI协调者：问答军师(v2统一skill)+QQQ/SPY量化子agent+独立风控审计子agent。只建议不执行。",
+      "type": "agent",
+      "status": "active",
+      "model": "qmodel_latest",
+      "version": 7,
+      "created_at": "2026-11-24T05:18:36.970822Z",
+      "updated_at": "2026-11-24T17:44:58.484883Z",
+      "metadata": {
+        "created_by": "forward"
+      },
+      "skills": [
+        {"skill_id": "skill_00whfyxfrhp1cs3i465e", "type": "custom", "version": "1795542251144911"},
+        {"skill_id": "skill_00wha8ecdawhtku8d9pr", "type": "custom", "version": "1795538392441074"}
+      ],
+      "multiagent": {
+        "type": "coordinator",
+        "agents": [
+          {"id": "agent_00wflfps12sxs2o560ap", "type": "agent", "version": "latest"},
+          {"id": "agent_00wflfq3h3cowgic0kji", "type": "agent", "version": "latest"}
+        ]
+      },
+      "mcp_server_names": ["moomoo"],
+      "enabled_builtin_tools": ["Bash", "Read", "Write", "Edit", "Glob", "Grep", "WebFetch", "WebSearch"],
+      "system_prompt_exported": false
+    },
+    {
+      "source_resource_id": "agent_00wflfq3h3cowgic0kji",
+      "id": "agent_00wflfq3h3cowgic0kji",
+      "name": "风控审计",
+      "description": "独立风控审计：仓位上限/回撤响应/kill switch/混合止盈止损执行审计，对交易信号有一票否决权。只审计不执行。",
+      "type": "agent",
+      "status": "active",
+      "model": "qmodel_latest",
+      "version": 2,
+      "created_at": "2026-11-24T05:18:20.418275Z",
+      "updated_at": "2026-11-24T16:41:01.418671Z",
+      "skills": [
+        {"skill_id": "skill_00wha84lg46wwrlmlrge", "type": "custom", "version": "1795538387381549"},
+        {"skill_id": "skill_00wha8ecdawhtku8d9pr", "type": "custom", "version": "1795538392441074"}
+      ],
+      "multiagent": null,
+      "mcp_server_names": ["moomoo"],
+      "enabled_builtin_tools": ["Bash", "Read", "Write", "Glob", "Grep"],
+      "system_prompt_exported": false
+    },
+    {
+      "source_resource_id": "agent_00wflfps12sxs2o560ap",
+      "id": "agent_00wflfps12sxs2o560ap",
+      "name": "QQQ-SPY量化建模",
+      "description": "QQQ/SPY超短线随机游走数学建模：GBM/OU regime判别+z-score信号+0DTE期权gamma噪声过滤+混合制退出。只建议不执行。",
+      "type": "agent",
+      "status": "active",
+      "model": "qmodel_latest",
+      "version": 3,
+      "created_at": "2026-11-24T05:18:20.252501Z",
+      "updated_at": "2026-11-24T16:41:25.41249Z",
+      "skills": [
+        {"skill_id": "skill_00wfleijxu4n49xkbhhu", "type": "custom", "version": "1795497999161008"},
+        {"skill_id": "skill_00wha8ecdawhtku8d9pr", "type": "custom", "version": "1795538392441074"}
+      ],
+      "multiagent": null,
+      "mcp_server_names": ["moomoo"],
+      "enabled_builtin_tools": ["Bash", "Read", "Write", "Glob", "Grep", "WebSearch"],
+      "system_prompt_exported": false
+    },
+    {
+      "source_resource_id": "agent_00vvxra04l4w0pswgwf4",
+      "id": "agent_00vvxra04l4w0pswgwf4",
+      "name": "moomoo trading",
+      "type": "agent",
+      "status": "archived",
+      "model": {
+        "context_window": 1000000,
+        "id": "qmodel_latest"
+      },
+      "version": 5,
+      "created_at": "2026-11-18T17:05:11.916753Z",
+      "updated_at": "2026-11-20T17:16:33.585338Z",
+      "archived_at": "2026-11-20T17:16:33.585338Z",
+      "skills": [
+        {"skill_id": "skill_00w2b05s1eayqxt4gufv", "type": "custom", "version": "1795175704424980"},
+        {"skill_id": "skill_00w2b02ftr5z5ythpv37", "type": "custom", "version": "1795175702692814"},
+        {"skill_id": "skill_00w2b03thrmkiwjeksg1", "type": "custom", "version": "1795175703410080"},
+        {"skill_id": "skill_00w2b0398jv28xabyiff", "type": "custom", "version": "1795175703116005"},
+        {"skill_id": "skill_00w2b05ze21vl0qw9o3l", "type": "custom", "version": "1795175704531799"},
+        {"skill_id": "skill_00w2b068op2blhoxpqz7", "type": "custom", "version": "1795175704666082"},
+        {"skill_id": "skill_00w2b05jfpu69s0ssj2t", "type": "custom", "version": "1795175704300656"},
+        {"skill_id": "skill_00w2b030ww4qphnmrcd4", "type": "custom", "version": "1795175702997444"},
+        {"skill_id": "skill_00w2b04lxhpflv5rknpm", "type": "custom", "version": "1795175703817573"},
+        {"skill_id": "skill_00w2b04bvhukhus7pmol", "type": "custom", "version": "1795175703673072"}
+      ],
+      "multiagent": null,
+      "mcp_server_names": ["moomoo"],
+      "enabled_builtin_tools": ["Bash", "Read", "Write", "Edit", "Glob", "Grep", "WebFetch", "WebSearch", "ImageSearch", "ImageGen", "DeliverArtifacts"],
+      "system_prompt_exported": false,
+      "account_redaction": {
+        "applied": true,
+        "status": "payload_excluded",
+        "reason": "System prompt contains disallowed historical account details; only non-sensitive metadata is retained."
+      }
+    }
+  ]
+}

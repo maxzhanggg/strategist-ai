@@ -1,0 +1,68 @@
+{
+  "record_type": "isolated_click_1s_runtime_verification",
+  "verified_at_utc": "2026-11-25T10:07:02.729Z",
+  "account_id": "5857187",
+  "execution_called": false,
+  "checks": {
+    "QQQ": {
+      "http_status": 200,
+      "requested_symbols": [
+        "QQQ"
+      ],
+      "returned_symbols": [
+        "QQQ"
+      ],
+      "phase": "PREMARKET",
+      "data_status": "LIVE",
+      "resolution": "1s",
+      "bar_seconds": 1,
+      "bar_count": 370,
+      "kline_age_ms": 0,
+      "analyzed_price": 638.1,
+      "model_last": 638.1,
+      "analyzed_price_source": "LAST_FRESH_1S_BAR_CLOSE",
+      "fallback": null,
+      "signal": "WAIT",
+      "tick_count": 100,
+      "tick_period": "BEFORE",
+      "tick_fresh": true,
+      "error": null
+    },
+    "SPY": {
+      "http_status": 200,
+      "requested_symbols": [
+        "SPY"
+      ],
+      "returned_symbols": [
+        "SPY"
+      ],
+      "phase": "PREMARKET",
+      "data_status": "LIVE",
+      "resolution": "1s",
+      "bar_seconds": 1,
+      "bar_count": 370,
+      "kline_age_ms": 0,
+      "analyzed_price": 718.78,
+      "model_last": 718.78,
+      "analyzed_price_source": "LAST_FRESH_1S_BAR_CLOSE",
+      "fallback": null,
+      "signal": "WAIT",
+      "tick_count": 100,
+      "tick_period": "BEFORE",
+      "tick_fresh": true,
+      "error": null
+    },
+    "invalid_symbol": {
+      "http_status": 400,
+      "body": {
+        "error": "symbol must be QQQ or SPY"
+      }
+    }
+  },
+  "notes": [
+    "Each request used force=1 and a single symbol.",
+    "The model price is the last close of the freshly fetched 1-second bars; live quote is display-only.",
+    "No 1-minute fallback is permitted.",
+    "WAIT is expected before the US cash open; no options plan or order was generated."
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "evidence_class": "authentic_api_derived_metadata",
+  "schema_version": "1.0",
+  "export_title": "Moomoo x Qoder challenge QCA metadata evidence export",
+  "generated_at": "2026-11-25T06:19:44Z",
+  "retrieval_window_utc": {
+    "start": "2026-11-25T06:17:47Z",
+    "end": "2026-11-25T06:19:44Z"
+  },
+  "export_root": "evidence/qca/2026-11-25",
+  "workspace": {
+    "workspace_id": "ws_00vvwe3fbmscgli9n58s",
+    "name": "Personal",
+    "type": "personal",
+    "is_default": true
+  },
+  "current_competition_account_id": "5857187",
+  "scope": {
+    "operations": "read_only_metadata_research_and_export",
+    "application_source_edited": false,
+    "cloud_resources_modified": false,
+    "qca_agents_templates_schedules_sessions_created_run_updated_or_deleted": false,
+    "orders_placed": false,
+    "original_cloud_records_altered": false
+  },
+  "retrieval_calls": [
+    {"tool": "mcp__plugin_qoder-cloud-agents_qca__list_accessible_workspaces", "request": {}, "status_code": 200, "returned_count": 1},
+    {"tool": "mcp__plugin_qoder-cloud-agents_qca__list_agents", "request": {"workspace_id": "ws_00vvwe3fbmscgli9n58s", "include_archived": true, "limit": 100}, "status_code": 200, "returned_count": 5, "has_more": false},
+    {"tool": "mcp__plugin_qoder-cloud-agents_qca__list_forward_templates", "request": {"limit": 100}, "status_code": 200, "returned_count": 2, "has_more": false},
+    {"tool": "mcp__plugin_qoder-cloud-agents_qca__list_forward_schedules", "request": {"limit": 100, "order": "desc"}, "status_code": 200, "returned_count": 6, "has_more": false},
+    {"tool": "mcp__plugin_qoder-cloud-agents_qca__list_forward_sessions", "request": {"limit": 100, "order": "desc", "include_archived": true}, "status_code": 200, "returned_count": 23, "has_more": false},
+    {"tool": "mcp__plugin_qoder-cloud-agents_qca__list_sessions", "request": {"workspace_id": "ws_00vvwe3fbmscgli9n58s", "limit": 100, "order": "desc", "include_archived": true}, "status_code": 200, "returned_count": 23, "has_more": false},
+    {"tool": "mcp__plugin_qoder-cloud-agents_qca__list_deployment_runs", "request": {"workspace_id": "ws_00vvwe3fbmscgli9n58s", "limit": 100}, "status_code": 200, "returned_count": 0, "has_more": false},
+    {"tool": "mcp__plugin_qoder-cloud-agents_qca__list_forward_schedule_runs", "request": {"identity_id": "idn_683e075e576559731243ff64", "limit": 100, "order": "desc"}, "status_code": 200, "returned_count": 28, "has_more": false},
+    {"tool": "mcp__plugin_qoder-cloud-agents_qca__get_forward_schedule_run", "request_ids": ["srun_5dfcb2fff5965269bec28b6f", "srun_c883947cb1e224d1cac043f5", "srun_ddb2b86ec781ced084010565", "srun_dded724a5bda248b28b68562", "srun_3c8ed9f9f104b0006ffa51e8"], "status_code": 200, "returned_count": 5},
+    {"tool": "mcp__plugin_qoder-cloud-agents_qca__get_forward_session", "request_ids": ["sess_00wivumfraxohwkj3jwr", "sess_00wh6oeyboh6oxnu7l5g", "sess_00wh6oeyvn1ts4s1z3eh", "sess_00wh402o53nr48i9yj20", "sess_00wh1bqblmakgimvaeam", "sess_00wgtao56r2m8ul7sink"], "status_code": 200, "returned_count": 6},
+    {"tool": "mcp__plugin_qoder-cloud-agents_qca__list_forward_session_events", "request": {"session_id": "sess_00wivumfraxohwkj3jwr", "include_thinking": false, "include_tool_calls": false, "limit": 100, "order": "asc"}, "status_code": 200, "returned_count": 16, "has_more": false}
+  ],
+  "actual_counts": {
+    "accessible_workspaces": 1,
+    "agents": 5,
+    "agents_active": 4,
+    "agents_archived": 1,
+    "templates": 2,
+    "schedules": 6,
+    "forward_sessions": 23,
+    "managed_sessions": 23,
+    "unique_sessions": 23,
+    "sessions_idle": 10,
+    "sessions_terminated": 13,
+    "forward_schedule_runs": 28,
+    "schedule_runs_completed": 17,
+    "schedule_runs_failed": 11,
+    "failed_runs_with_idempotency_conflict": 11,
+    "managed_deployment_runs": 0,
+    "selected_successful_run_session_pairs": 5,
+    "oauth_verification_events": 16,
+    "run_result_payloads_with_account_redaction": 11,
+    "data_files": 9,
+    "total_files_including_manifest": 10
+  },
+  "redaction_actions": {
+    "historical_account_policy": "No position, order, account-value, or other details from the disallowed historical account are exported. Original cloud records were not altered.",
+    "agent_payload_exclusions": [
+      {
+        "source_resource_id": "agent_00vvxra04l4w0pswgwf4",
+        "status": "payload_excluded",
+        "reason": "Archived agent system prompt contains disallowed historical account details; only non-sensitive metadata is retained."
+      }
+    ],
+    "run_payload_exclusions_explicit_historical_account_reference": [
+      "srun_0ced5b935e1f583948acf3ab",
+      "srun_dc72c17a6528b2e850bfbfaf",
+      "srun_3c8ed9f9f104b0006ffa51e8",
+      "srun_2464dda5b2e4ab59cd77536f",
+      "srun_ea54855b7cc06ff0f0a421c4",
+      "srun_da71418f2faa8db8eac7e4c1",
+      "srun_657a64380ba93b52dda7a642",
+      "srun_bbd3b426f1b7030cbd085413"
+    ],
+    "run_payload_exclusions_conservative_historical_window": [
+      "srun_383e360af026fe054f0d79e4",
+      "srun_02424c87b706073fb4ffa628",
+      "srun_e3122c88e0e7b2b9d472111c"
+    ],
+    "other_minimization": [
+      "All schedule-run result_payload values are omitted; presence and export status are retained as metadata.",
+      "OAuth session.updated agent snapshot is reduced to agent ID, name, and version.",
+      "Template and agent system prompts, MCP URLs, permission policies, environment values, file contents, owner IDs, and Vault values are omitted.",
+      "Schedule initial-message content is omitted; count, type, and version are retained."
+    ],
+    "secret_classes_not_exported": [
+      "personal access tokens",
+      "OAuth access or refresh tokens",
+      "callback URLs",
+      "credentials",
+      "Vault secret values",
+      ".env contents"
+    ]
+  },
+  "limitations": [
+    "This is a point-in-time export, not a claim of complete historical coverage.",
+    "All list calls used limit 100 and returned has_more=false at retrieval time; API visibility, retention, and default filters still apply.",
+    "Default template and schedule listings may omit archived records. Archived sessions and agents were explicitly requested.",
+    "Forward APIs support personal access only and were called without a workspace selector; Managed APIs used the listed personal workspace ID.",
+    "The Managed deployment-run listing was empty; Forward schedule runs are exported separately.",
+    "Schedule-run result payloads are not exported. Selected verbatim event output is limited to the OAuth verification session user and agent messages.",
+    "The OAuth account values are the cloud agent's recorded report of tool results; this export did not independently query Moomoo.",
+    "No missing events were fabricated and no failures were reclassified as successes."
+  ],
+  "validation": {
+    "data_file_json_parse": "passed",
+    "jsonl_line_parse": "passed_28_of_28",
+    "expected_count_checks": "passed",
+    "run_status_and_failure_checks": "passed",
+    "run_session_link_checks": "passed",
+    "privacy_pattern_scan": "passed",
+    "privacy_scan_checks": [
+      "disallowed historical account identifier absent",
+      "bearer token pattern absent",
+      "access_token and refresh_token fields absent",
+      "client_secret field absent",
+      "callback URL field absent",
+      "authorization header absent",
+      "URLs absent",
+      "raw result_payload field absent"
+    ],
+    "note": "The manifest is included in the final post-write JSON validation pass; it has no self-checksum."
+  },
+  "files": [
+    {
+      "file": "workspace_summary.json",
+      "format": "json",
+      "evidence_class": "authentic_api_derived_metadata",
+      "retrieved_at": "2026-11-25T06:19:44Z",
+      "record_count": 1,
+      "bytes": 1132,
+      "sha256": "6cc89c67d3851cbf280a80430f6a4e462f1e32363adf96635d9bbde1f53678f6",
+      "source_resource_ids": ["ws_00vvwe3fbmscgli9n58s"]
+    },
+    {
+      "file": "agents.json",
+      "format": "json",
+      "evidence_class": "authentic_api_derived_metadata",
+      "retrieved_at": "2026-11-25T06:19:44Z",
+      "record_count": 5,
+      "bytes": 6851,
+      "sha256": "5b0d14126fd1d09d2a12e890edbdc53f78fe090b522afaa8896c83b75e4983a9",
+      "source_resource_ids": ["agent_00wflhn1go16olls4ten", "agent_00wflglzov8cg3wz53x9", "agent_00wflfq3h3cowgic0kji", "agent_00wflfps12sxs2o560ap", "agent_00vvxra04l4w0pswgwf4"]
+    },
+    {
+      "file": "templates.json",
+      "format": "json",
+      "evidence_class": "authentic_api_derived_metadata",
+      "retrieved_at": "2026-11-25T06:19:44Z",
+      "record_count": 2,
+      "bytes": 3487,
+      "sha256": "617a1a2beeca3216540a263efed55b47e307138412530773524693582d8102e2",
+      "source_resource_ids": ["tmpl_07cf25f8a0e35cdf67592774", "tmpl_98cad6edb3aa442af1a91cf7"]
+    },
+    {
+      "file": "schedules.json",
+      "format": "json",
+      "evidence_class": "authentic_api_derived_metadata",
+      "retrieved_at": "2026-11-25T06:19:44Z",
+      "record_count": 6,
+      "bytes": 7777,
+      "sha256": "6cf64b6e49c4508436ee5f62d80fbd0c0befc6b799636adec782b430a6b48827",
+      "source_resource_ids": ["sched_13e7ffbcb6fb83a712d4c0bd", "sched_7e64690c152de206bea0f5d1", "sched_11742ec586ab2d81833fa516", "sched_8e2a321aef94e89a4bf40512", "sched_727c65e69f8c93b4eed2e12c", "sched_f6ab240df5804836bbfdc61a"]
+    },
+    {
+      "file": "sessions_recent.json",
+      "format": "json",
+      "evidence_class": "authentic_api_derived_metadata",
+      "retrieved_at": "2026-11-25T06:19:44Z",
+      "record_count": 23,
+      "bytes": 33331,
+      "sha256": "ddb2a29bf9918556c7d2e81ce78567dc5ff1b443e59e1864f4541e16ad69194d",
+      "source_resource_ids": ["sess_00wivumfraxohwkj3jwr", "sess_00wh6oeyvn1ts4s1z3eh", "sess_00wh6oeyboh6oxnu7l5g", "sess_00wh402o53nr48i9yj20", "sess_00wh1bqbllurlas0h3my", "sess_00wh1bqblmakgimvaeam", "sess_00wgyndmn53i8s12y4b7", "sess_00wgvz1ejfke8ch3mn62", "sess_00wgvz1dkgq2oxmw6rqk", "sess_00wgtao56r2m8ul7sink", "sess_00w327fco3n5sk3a4k2r", "sess_00w2zj460x88xqeb1quy", "sess_00w2wuqreh2bkyn29n6o", "sess_00w2u6efhhu68zscep79", "sess_00w2ri3xy8hds1wgqxn8", "sess_00w2otq888dttq8o1ywj", "sess_00w2m5fb0oow0qr1rahz", "sess_00w2jh1f4h4aoqnn0vbl", "sess_00w2bp2go7y0xgxg75ep", "sess_00w2baulcrke8r9pnd7k", "sess_00w2b2eoxhdkxl8hc2pw", "sess_00vw3q6yezchsfd7ajf4", "sess_00vvxsq01jb40psuptef"]
+    },
+    {
+      "file": "schedule_runs_metadata.jsonl",
+      "format": "jsonl",
+      "evidence_class": "authentic_api_derived_metadata",
+      "retrieved_at": "2026-11-25T06:19:44Z",
+      "record_count": 28,
+      "bytes": 32763,
+      "sha256": "ec26a035ef2d1ff5be837fc0d7f31ac87ac319bb161fd1461bf52dce111956db",
+      "source_resource_ids": ["srun_b557adbd4b472623a7aad9e3", "srun_b7080908fb5fa0c260e8e939", "srun_c6837292b2a9e2f1bf58e1ea", "srun_c541d66bb1262c5018af820e", "srun_ec29a81702bab2b8f16df4e1", "srun_3d0a5c0f459305e1ebfcbf73", "srun_019f1689234ce69d2fe09163", "srun_3efff324fca5544d7efcd804", "srun_2174863a3b757b6146c1dfc3", "srun_10dd68861e8ce37195f42693", "srun_decf450825e2c5ba7a3b1a81", "srun_c883947cb1e224d1cac043f5", "srun_5dfcb2fff5965269bec28b6f", "srun_ddb2b86ec781ced084010565", "srun_dded724a5bda248b28b68562", "srun_b0aba12a439e4b0f19bc180f", "srun_0ced5b935e1f583948acf3ab", "srun_dc72c17a6528b2e850bfbfaf", "srun_b9e1501bef6e054245a8f99f", "srun_3c8ed9f9f104b0006ffa51e8", "srun_383e360af026fe054f0d79e4", "srun_02424c87b706073fb4ffa628", "srun_2464dda5b2e4ab59cd77536f", "srun_ea54855b7cc06ff0f0a421c4", "srun_da71418f2faa8db8eac7e4c1", "srun_e3122c88e0e7b2b9d472111c", "srun_657a64380ba93b52dda7a642", "srun_bbd3b426f1b7030cbd085413"]
+    },
+    {
+      "file": "failed_schedule_runs.json",
+      "format": "json",
+      "evidence_class": "authentic_api_derived_metadata",
+      "retrieved_at": "2026-11-25T06:19:44Z",
+      "record_count": 11,
+      "bytes": 11605,
+      "sha256": "7b18e0f9599fa71d46b15c44bd4cc508260e46253239408b3471f5a2e19f90c3",
+      "source_resource_ids": ["srun_b557adbd4b472623a7aad9e3", "srun_b7080908fb5fa0c260e8e939", "srun_c6837292b2a9e2f1bf58e1ea", "srun_c541d66bb1262c5018af820e", "srun_ec29a81702bab2b8f16df4e1", "srun_3d0a5c0f459305e1ebfcbf73", "srun_019f1689234ce69d2fe09163", "srun_3efff324fca5544d7efcd804", "srun_2174863a3b757b6146c1dfc3", "srun_10dd68861e8ce37195f42693", "srun_decf450825e2c5ba7a3b1a81"]
+    },
+    {
+      "file": "successful_run_session_pairs.json",
+      "format": "json",
+      "evidence_class": "authentic_api_derived_metadata",
+      "retrieved_at": "2026-11-25T06:19:44Z",
+      "record_count": 5,
+      "bytes": 11114,
+      "sha256": "2e2c231d2da57046a8d6dba158225f52035e76298f783c1b5355ac6642c2ce22",
+      "source_resource_ids": ["srun_5dfcb2fff5965269bec28b6f", "sess_00wh6oeyboh6oxnu7l5g", "srun_c883947cb1e224d1cac043f5", "sess_00wh6oeyvn1ts4s1z3eh", "srun_ddb2b86ec781ced084010565", "sess_00wh402o53nr48i9yj20", "srun_dded724a5bda248b28b68562", "sess_00wh1bqblmakgimvaeam", "srun_3c8ed9f9f104b0006ffa51e8", "sess_00wgtao56r2m8ul7sink"]
+    },
+    {
+      "file": "oauth_verification_session.json",
+      "format": "json",
+      "evidence_class": "authentic_api_derived_metadata",
+      "retrieved_at": "2026-11-25T06:19:44Z",
+      "record_count": 16,
+      "bytes": 8915,
+      "sha256": "12c57cdde04a1986a12ba93f4e710f9d682a0414c6dbff88429fa64e5dcf0e75",
+      "source_resource_ids": ["sess_00wivumfraxohwkj3jwr", "evt_00wivun8ym77k9dgo99h", "evt_00wivunrwchkw8uz25v5", "evt_00wivunrwchkx0523sqz", "evt_00wivunpgy1hc7pcn6x7", "evt_00wivunqse41ua4p158q", "evt_00wivuztfrgn4wa685u5", "evt_00wivv1r7vxtt6946yfq", "evt_00wivv79tcwe8n2ubii4", "evt_00wivv93zo8htuu8gmub", "evt_00wivvk3dkhs0dq2ffev", "evt_00wivvmyqdiblwssmuoh", "evt_00wivvs29xcsg05zyuaz", "evt_00wivvz4fl91c9a2dxl9", "evt_00wivvz4zkfsw5zbctlv", "evt_00wivvz74zaio9cek22p", "evt_00wivvz3e4ruopobo8pz"]
+    }
+  ],
+  "manifest_self": {
+    "file": "export_manifest.json",
+    "format": "json",
+    "evidence_class": "authentic_api_derived_metadata",
+    "record_count": 1,
+    "checksum": "not_self_referenced"
+  }
+}

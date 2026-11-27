@@ -1,0 +1,203 @@
+{
+  "document_status": "ORDER_ONLY_DIAGNOSTICS_UNRECONCILED",
+  "performance_claim_approved": false,
+  "account_id": "5857187",
+  "source": "moomoo CLI simulated order history (read-only)",
+  "range_utc": [
+    "2026-11-17T00:00:00+00:00",
+    "2026-11-26T00:00:00+00:00"
+  ],
+  "starting_capital_assumption_usd": 100000.0,
+  "account_nav_snapshot_usd": 187462.536,
+  "orders_returned_unique": 244,
+  "filled_orders": 188,
+  "unfilled_or_cancelled_orders": 56,
+  "closed_lot_matches": 61,
+  "winning_closed_lots": 34,
+  "losing_closed_lots": 27,
+  "scratch_closed_lots": 0,
+  "win_rate_closed_lot_pct": 55.73770491803278,
+  "gross_profit_usd": 55963.653000000006,
+  "gross_loss_usd": 125637.54000000002,
+  "net_realized_pnl_gross_usd": -69673.88700000003,
+  "profit_factor": 0.4454373509701001,
+  "average_win_usd": 1645.9897941176473,
+  "average_loss_usd": 4653.242222222223,
+  "payoff_ratio": 0.35372966106449133,
+  "largest_win_usd": 10965.5,
+  "largest_loss_usd": -32689.9,
+  "daily_realized_pnl_et": {
+    "2026-11-20": {
+      "realized_pnl": -38369.3,
+      "closed_lots": 13,
+      "wins": 7,
+      "losses": 6,
+      "scratch": 0,
+      "gross_notional": 1989818.0000000002,
+      "orders": 26
+    },
+    "2026-11-23": {
+      "realized_pnl": 476.95299999999156,
+      "closed_lots": 13,
+      "wins": 8,
+      "losses": 5,
+      "scratch": 0,
+      "gross_notional": 718789.655,
+      "orders": 38
+    },
+    "2026-11-24": {
+      "realized_pnl": -31781.540000000008,
+      "closed_lots": 35,
+      "wins": 19,
+      "losses": 16,
+      "scratch": 0,
+      "gross_notional": 1014517.7,
+      "orders": 124
+    }
+  },
+  "positive_days": 1,
+  "negative_days": 2,
+  "flat_days": 0,
+  "best_day_gross_pnl_usd": 476.95299999999156,
+  "worst_day_gross_pnl_usd": -38369.3,
+  "daily_stddev_gross_pnl_usd": 16973.968057615813,
+  "gross_notional_traded_usd": 3723125.3550000004,
+  "nav_change_vs_official_initial_capital_usd": 87462.536,
+  "nav_change_vs_official_initial_capital_pct": 87.462536,
+  "reconciliation_gap_usd_nav_minus_start_minus_reconstructed_pnl": 157136.423,
+  "open_lots_at_end": [
+    {
+      "symbol": "BE261127C147000",
+      "qty": 40.0,
+      "price": 9.485,
+      "entry_order_id": "3299635",
+      "entry_time": "1795197595000000",
+      "entry_day": "2026-11-20",
+      "kind": "OPTION",
+      "multiplier": 100
+    },
+    {
+      "symbol": "ANT261218P90000",
+      "qty": -20.0,
+      "price": 10.0,
+      "entry_order_id": "3302295",
+      "entry_time": "1795445247000000",
+      "entry_day": "2026-11-23",
+      "kind": "OPTION",
+      "multiplier": 100
+    },
+    {
+      "symbol": "SNDK261127P92500",
+      "qty": 60.0,
+      "price": 5.84,
+      "entry_order_id": "3302299",
+      "entry_time": "1795445276000000",
+      "entry_day": "2026-11-23",
+      "kind": "OPTION",
+      "multiplier": 100
+    },
+    {
+      "symbol": "QQQ261123C648000",
+      "qty": -20.0,
+      "price": 6.04,
+      "entry_order_id": "3302399",
+      "entry_time": "1795445925000000",
+      "entry_day": "2026-11-23",
+      "kind": "OPTION",
+      "multiplier": 100
+    },
+    {
+      "symbol": "QQQ261123P650000",
+      "qty": -20.0,
+      "price": 4.62,
+      "entry_order_id": "3302427",
+      "entry_time": "1795446360000000",
+      "entry_day": "2026-11-23",
+      "kind": "OPTION",
+      "multiplier": 100
+    },
+    {
+      "symbol": "QQQ261123P655000",
+      "qty": -40.0,
+      "price": 3.695,
+      "entry_order_id": "3302559",
+      "entry_time": "1795447797000000",
+      "entry_day": "2026-11-23",
+      "kind": "OPTION",
+      "multiplier": 100
+    },
+    {
+      "symbol": "BX",
+      "qty": 20.0,
+      "price": 115.31,
+      "entry_order_id": "3303922",
+      "entry_time": "1795524434000000",
+      "entry_day": "2026-11-24",
+      "kind": "STOCK_ETF",
+      "multiplier": 1
+    },
+    {
+      "symbol": "CIBR",
+      "qty": 40.0,
+      "price": 94.46,
+      "entry_order_id": "3303925",
+      "entry_time": "1795524512000000",
+      "entry_day": "2026-11-24",
+      "kind": "STOCK_ETF",
+      "multiplier": 1
+    },
+    {
+      "symbol": "QQQ261124C640000",
+      "qty": 80.0,
+      "price": 4.28,
+      "entry_order_id": "3304217",
+      "entry_time": "1795532161000000",
+      "entry_day": "2026-11-24",
+      "kind": "OPTION",
+      "multiplier": 100
+    },
+    {
+      "symbol": "QQQ261124P637000",
+      "qty": 40.0,
+      "price": 2.63,
+      "entry_order_id": "3304650",
+      "entry_time": "1795540722000000",
+      "entry_day": "2026-11-24",
+      "kind": "OPTION",
+      "multiplier": 100
+    },
+    {
+      "symbol": "QQQ261124P641000",
+      "qty": -20.0,
+      "price": 2.68,
+      "entry_order_id": "3304714",
+      "entry_time": "1795542336000000",
+      "entry_day": "2026-11-24",
+      "kind": "OPTION",
+      "multiplier": 100
+    },
+    {
+      "symbol": "QQQ261124P639000",
+      "qty": -20.0,
+      "price": 2.08,
+      "entry_order_id": "3304755",
+      "entry_time": "1795543367000000",
+      "entry_day": "2026-11-24",
+      "kind": "OPTION",
+      "multiplier": 100
+    }
+  ],
+  "not_computed": {
+    "risk_adjusted_return": "Requires a reconciled NAV/equity curve.",
+    "maximum_drawdown": "Requires intraday mark-to-market NAV; daily FIFO P&L is not an equity curve.",
+    "sharpe_ratio": "Requires verified periodic returns and a return-frequency convention.",
+    "sortino_ratio": "Requires verified periodic returns and downside deviations."
+  },
+  "caveats": [
+    "These FIFO figures are diagnostics only and are not account performance.",
+    "Order history does not expose all expiry, exercise, assignment, forced-liquidation, fee, or cash-flow events.",
+    "Closed-lot win rate uses FIFO lot matching, not a manually grouped trade-session definition.",
+    "The $100,000 starting capital is the official challenge assumption; external cash flows were not independently reconstructed.",
+    "A current NAV snapshot minus official starting capital is not a risk-adjusted return calculation."
+  ]
+}

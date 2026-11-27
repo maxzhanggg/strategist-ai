@@ -1,0 +1,216 @@
+{
+  "evidence_class": "authentic_api_derived_metadata",
+  "schema_version": "1.0",
+  "retrieved_at": "2026-11-25T06:19:44Z",
+  "retrieval_window_utc": {
+    "start": "2026-11-25T06:17:47Z",
+    "end": "2026-11-25T06:19:44Z"
+  },
+  "source": {
+    "service": "Qoder Cloud Agents MCP",
+    "tools": [
+      "mcp__plugin_qoder-cloud-agents_qca__get_forward_schedule_run",
+      "mcp__plugin_qoder-cloud-agents_qca__get_forward_session"
+    ],
+    "status_code": 200
+  },
+  "selection_policy": "The five requested successful run/session pairs, each verified by exact-ID read-only get calls. Result payloads are not exported; the pair containing a disallowed historical account identifier is explicitly marked redacted.",
+  "completeness": "Selected pairs only; not a complete list of successful runs or sessions.",
+  "count": 5,
+  "items": [
+    {
+      "source_resource_ids": ["srun_5dfcb2fff5965269bec28b6f", "sess_00wh6oeyboh6oxnu7l5g"],
+      "verification": {"run_get_status_code": 200, "session_get_status_code": 200},
+      "run": {
+        "id": "srun_5dfcb2fff5965269bec28b6f",
+        "identity_id": "idn_683e075e576559731243ff64",
+        "schedule_id": "sched_8e2a321aef94e89a4bf40512",
+        "template_id": "tmpl_98cad6edb3aa442af1a91cf7",
+        "session_id": "sess_00wh6oeyboh6oxnu7l5g",
+        "status": "completed",
+        "attempt": 1,
+        "created_at": "2026-11-24T16:00:00Z",
+        "triggered_at": "2026-11-24T16:00:00Z",
+        "started_at": "2026-11-24T16:00:01Z",
+        "completed_at": "2026-11-24T16:01:28Z",
+        "duration_ms": 87371,
+        "push_status": "skipped",
+        "push_finished_at": "2026-11-24T16:01:28Z",
+        "trigger_context": {"execution": {"max_attempts": 1, "session_mode": "new_session", "timeout_ms": 1800000}, "schedule_version": 1, "scheduled_at": "2026-11-24T16:00:00Z", "type": "schedule"}
+      },
+      "session": {
+        "id": "sess_00wh6oeyboh6oxnu7l5g",
+        "identity_id": "idn_683e075e576559731243ff64",
+        "title": "量化巡逻（凌晨段）",
+        "status": "idle",
+        "source_type": "schedule",
+        "created_at": "2026-11-24T16:00:01Z",
+        "updated_at": "2026-11-24T16:00:01Z",
+        "archived_at": null,
+        "metadata": {"run_id": "srun_5dfcb2fff5965269bec28b6f", "schedule_id": "sched_8e2a321aef94e89a4bf40512", "source": "schedule"},
+        "template": {"id": "tmpl_98cad6edb3aa442af1a91cf7", "name": "量化巡逻", "model": "qmodel_latest", "type": "template", "version": 2},
+        "stats": {"active_seconds": 86, "duration_seconds": 51501},
+        "usage": {"credits": 38.11, "model_credits": 37.85, "sandbox_runtime_credits": 0.26, "total_credits": 38.11}
+      },
+      "result_payload_present": true,
+      "result_payload_exported": false,
+      "account_redaction": {"applied": false, "status": "not_exported_metadata_only"}
+    },
+    {
+      "source_resource_ids": ["srun_c883947cb1e224d1cac043f5", "sess_00wh6oeyvn1ts4s1z3eh"],
+      "verification": {"run_get_status_code": 200, "session_get_status_code": 200},
+      "run": {
+        "id": "srun_c883947cb1e224d1cac043f5",
+        "identity_id": "idn_683e075e576559731243ff64",
+        "schedule_id": "sched_7e64690c152de206bea0f5d1",
+        "template_id": "tmpl_07cf25f8a0e35cdf67592774",
+        "session_id": "sess_00wh6oeyvn1ts4s1z3eh",
+        "status": "completed",
+        "attempt": 1,
+        "created_at": "2026-11-24T16:00:00Z",
+        "triggered_at": "2026-11-24T16:00:00Z",
+        "started_at": "2026-11-24T16:00:01Z",
+        "completed_at": "2026-11-24T16:02:31Z",
+        "duration_ms": 149998,
+        "push_status": "skipped",
+        "push_finished_at": "2026-11-24T16:02:31Z",
+        "trigger_context": {"execution": {"max_attempts": 1, "session_mode": "new_session", "timeout_ms": 1800000}, "schedule_version": 1, "scheduled_at": "2026-11-24T16:00:00Z", "type": "schedule"}
+      },
+      "session": {
+        "id": "sess_00wh6oeyvn1ts4s1z3eh",
+        "identity_id": "idn_683e075e576559731243ff64",
+        "title": "风控巡逻（凌晨段）",
+        "status": "idle",
+        "source_type": "schedule",
+        "created_at": "2026-11-24T16:00:01Z",
+        "updated_at": "2026-11-24T16:00:01Z",
+        "archived_at": null,
+        "metadata": {"run_id": "srun_c883947cb1e224d1cac043f5", "schedule_id": "sched_7e64690c152de206bea0f5d1", "source": "schedule"},
+        "template": {"id": "tmpl_07cf25f8a0e35cdf67592774", "name": "军师AI协调者", "model": "qmodel_latest", "type": "template", "version": 2},
+        "stats": {"active_seconds": 149, "duration_seconds": 51501},
+        "usage": {"credits": 35.63, "model_credits": 35.18, "sandbox_runtime_credits": 0.45, "total_credits": 35.63}
+      },
+      "result_payload_present": true,
+      "result_payload_exported": false,
+      "account_redaction": {"applied": false, "status": "not_exported_metadata_only"}
+    },
+    {
+      "source_resource_ids": ["srun_ddb2b86ec781ced084010565", "sess_00wh402o53nr48i9yj20"],
+      "verification": {"run_get_status_code": 200, "session_get_status_code": 200},
+      "run": {
+        "id": "srun_ddb2b86ec781ced084010565",
+        "identity_id": "idn_683e075e576559731243ff64",
+        "schedule_id": "sched_727c65e69f8c93b4eed2e12c",
+        "template_id": "tmpl_98cad6edb3aa442af1a91cf7",
+        "session_id": "sess_00wh402o53nr48i9yj20",
+        "status": "completed",
+        "attempt": 1,
+        "created_at": "2026-11-24T15:30:00Z",
+        "triggered_at": "2026-11-24T15:30:00Z",
+        "started_at": "2026-11-24T15:30:01Z",
+        "completed_at": "2026-11-24T15:31:29Z",
+        "duration_ms": 87786,
+        "push_status": "skipped",
+        "push_finished_at": "2026-11-24T15:31:29Z",
+        "trigger_context": {"execution": {"max_attempts": 1, "session_mode": "new_session", "timeout_ms": 1800000}, "schedule_version": 4, "scheduled_at": "2026-11-24T15:30:00Z", "type": "schedule"}
+      },
+      "session": {
+        "id": "sess_00wh402o53nr48i9yj20",
+        "identity_id": "idn_683e075e576559731243ff64",
+        "title": "量化巡逻（晚段）",
+        "status": "idle",
+        "source_type": "schedule",
+        "created_at": "2026-11-24T15:30:02Z",
+        "updated_at": "2026-11-24T15:30:02Z",
+        "archived_at": null,
+        "metadata": {"run_id": "srun_ddb2b86ec781ced084010565", "schedule_id": "sched_727c65e69f8c93b4eed2e12c", "source": "schedule"},
+        "template": {"id": "tmpl_98cad6edb3aa442af1a91cf7", "name": "量化巡逻", "model": "qmodel_latest", "type": "template", "version": 2},
+        "stats": {"active_seconds": 86, "duration_seconds": 53301},
+        "usage": {"credits": 37.91, "model_credits": 37.65, "sandbox_runtime_credits": 0.26, "total_credits": 37.91}
+      },
+      "result_payload_present": true,
+      "result_payload_exported": false,
+      "account_redaction": {"applied": false, "status": "not_exported_metadata_only"}
+    },
+    {
+      "source_resource_ids": ["srun_dded724a5bda248b28b68562", "sess_00wh1bqblmakgimvaeam"],
+      "verification": {"run_get_status_code": 200, "session_get_status_code": 200},
+      "run": {
+        "id": "srun_dded724a5bda248b28b68562",
+        "identity_id": "idn_683e075e576559731243ff64",
+        "schedule_id": "sched_11742ec586ab2d81833fa516",
+        "template_id": "tmpl_07cf25f8a0e35cdf67592774",
+        "session_id": "sess_00wh1bqblmakgimvaeam",
+        "status": "completed",
+        "attempt": 1,
+        "created_at": "2026-11-24T15:00:00Z",
+        "triggered_at": "2026-11-24T15:00:00Z",
+        "started_at": "2026-11-24T15:00:01Z",
+        "completed_at": "2026-11-24T15:02:20Z",
+        "duration_ms": 139022,
+        "push_status": "skipped",
+        "push_finished_at": "2026-11-24T15:02:20Z",
+        "trigger_context": {"execution": {"max_attempts": 1, "session_mode": "new_session", "timeout_ms": 1800000}, "schedule_version": 2, "scheduled_at": "2026-11-24T15:00:00Z", "type": "schedule"}
+      },
+      "session": {
+        "id": "sess_00wh1bqblmakgimvaeam",
+        "identity_id": "idn_683e075e576559731243ff64",
+        "title": "风控巡逻（晚段）",
+        "status": "idle",
+        "source_type": "schedule",
+        "created_at": "2026-11-24T15:00:01Z",
+        "updated_at": "2026-11-24T15:00:01Z",
+        "archived_at": null,
+        "metadata": {"run_id": "srun_dded724a5bda248b28b68562", "schedule_id": "sched_11742ec586ab2d81833fa516", "source": "schedule"},
+        "template": {"id": "tmpl_07cf25f8a0e35cdf67592774", "name": "军师AI协调者", "model": "qmodel_latest", "type": "template", "version": 2},
+        "stats": {"active_seconds": 138, "duration_seconds": 55102},
+        "usage": {"credits": 32.83, "model_credits": 32.41, "sandbox_runtime_credits": 0.42, "total_credits": 32.83}
+      },
+      "result_payload_present": true,
+      "result_payload_exported": false,
+      "account_redaction": {"applied": false, "status": "not_exported_metadata_only"}
+    },
+    {
+      "source_resource_ids": ["srun_3c8ed9f9f104b0006ffa51e8", "sess_00wgtao56r2m8ul7sink"],
+      "verification": {"run_get_status_code": 200, "session_get_status_code": 200},
+      "run": {
+        "id": "srun_3c8ed9f9f104b0006ffa51e8",
+        "identity_id": "idn_683e075e576559731243ff64",
+        "schedule_id": "sched_f6ab240df5804836bbfdc61a",
+        "template_id": "tmpl_07cf25f8a0e35cdf67592774",
+        "session_id": "sess_00wgtao56r2m8ul7sink",
+        "status": "completed",
+        "attempt": 1,
+        "created_at": "2026-11-24T13:30:00Z",
+        "triggered_at": "2026-11-24T13:30:00Z",
+        "started_at": "2026-11-24T13:30:00Z",
+        "completed_at": "2026-11-24T13:35:44Z",
+        "duration_ms": 343605,
+        "push_status": "skipped",
+        "push_finished_at": "2026-11-24T13:35:44Z",
+        "trigger_context": {"execution": {"max_attempts": 1, "session_mode": "new_session", "timeout_ms": 1800000}, "schedule_version": 1, "scheduled_at": "2026-11-24T13:30:00Z", "type": "schedule"}
+      },
+      "session": {
+        "id": "sess_00wgtao56r2m8ul7sink",
+        "identity_id": "idn_683e075e576559731243ff64",
+        "title": "盘前扫描v2",
+        "status": "idle",
+        "source_type": "schedule",
+        "created_at": "2026-11-24T13:30:00Z",
+        "updated_at": "2026-11-24T13:30:01Z",
+        "archived_at": null,
+        "metadata": {"run_id": "srun_3c8ed9f9f104b0006ffa51e8", "schedule_id": "sched_f6ab240df5804836bbfdc61a", "source": "schedule"},
+        "template": {"id": "tmpl_07cf25f8a0e35cdf67592774", "name": "军师AI协调者", "model": "qmodel_latest", "type": "template", "version": 2},
+        "stats": {"active_seconds": 342, "duration_seconds": 60502},
+        "usage": {"credits": 99.17, "model_credits": 98.12, "sandbox_runtime_credits": 1.04, "total_credits": 99.17}
+      },
+      "result_payload_present": true,
+      "result_payload_exported": false,
+      "account_redaction": {
+        "applied": true,
+        "status": "payload_excluded",
+        "reason": "Result payload contains a disallowed historical account identifier; only non-sensitive run and session metadata is retained."
+      }
+    }
+  ]
+}

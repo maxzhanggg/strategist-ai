@@ -1,0 +1,6 @@
+{
+  "document_status": "SUPERSEDED_DO_NOT_USE_AS_ACCOUNT_PERFORMANCE",
+  "reason": "The former metrics file could be mistaken for reconciled account performance.",
+  "replacement": "order_only_diagnostics_UNRECONCILED.json",
+  "performance_claim_approved": false
+}

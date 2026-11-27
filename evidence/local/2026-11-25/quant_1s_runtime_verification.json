@@ -1,0 +1,62 @@
+{
+  "record_type": "dashboard_quant_1s_runtime_verification",
+  "verified_at_utc": "2026-11-25T09:52:17.572Z",
+  "endpoint": "GET /api/quant/signal?force=1",
+  "account_id": "5857187",
+  "execution_called": false,
+  "phase": "PREMARKET",
+  "result": {
+    "dataStatus": "LIVE",
+    "dataFresh": true,
+    "cadence": "CLICK_ONLY",
+    "QQQ": {
+      "resolution": "1s",
+      "bar_seconds": 1,
+      "bar_count": 370,
+      "kline_age_ms": 0,
+      "signal": "WAIT",
+      "fallback": false,
+      "tick": {
+        "available": true,
+        "fresh": true,
+        "period": "BEFORE",
+        "count": 100,
+        "last_at": "2026-11-25T09:52:11.589Z",
+        "age_ms": 3109,
+        "directional_imbalance": 0.6361248970689694,
+        "confirmation": "NEUTRAL"
+      }
+    },
+    "SPY": {
+      "resolution": "1s",
+      "bar_seconds": 1,
+      "bar_count": 370,
+      "kline_age_ms": 0,
+      "signal": "WAIT",
+      "fallback": false,
+      "tick": {
+        "available": true,
+        "fresh": true,
+        "period": "BEFORE",
+        "count": 100,
+        "last_at": "2026-11-25T09:52:15.730Z",
+        "age_ms": 1267,
+        "directional_imbalance": 0.5795852805626526,
+        "confirmation": "NEUTRAL"
+      }
+    }
+  },
+  "browser_verification": {
+    "production_page_http": 200,
+    "console_errors": 0,
+    "structural_snapshot": "evidence/2026-11-25/dashboard_1s_engine_snapshot.txt",
+    "screenshot": "Not captured: in-app browser viewport was hidden; structural snapshot used instead"
+  },
+  "notes": [
+    "WAIT is expected before the 09:30 ET cash open; no options plan or order was generated.",
+    "The endpoint used live account data and real 1-second QQQ/SPY K-lines.",
+    "Ticker requests now explicitly select BEFORE/NORMAL/AFTER/OVERNIGHT from the ET market phase, preventing a pre-market request from defaulting to the prior NORMAL session.",
+    "Premarket tick activity can be sparse; freshness remains fail-closed at 120 seconds. Stale ticks cannot confirm a signal.",
+    "Latest tick-by-tick trades are a microstructure overlay, not historical tick backfill."
+  ]
+}

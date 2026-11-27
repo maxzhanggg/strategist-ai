@@ -1,0 +1,111 @@
+{
+  "record_type": "qca_post_update_configuration_readback",
+  "captured_at_utc": "2026-11-25T06:43:53Z",
+  "source": "live QCA MCP get/list/update responses",
+  "workspace_id": "ws_00vvwe3fbmscgli9n58s",
+  "account_id": "5857187",
+  "policy_version": "2.3.0",
+  "configuration_status": "verified",
+  "runtime_status": "not rerun after this update; QCA billing credits were exhausted",
+  "coordinator_template": {
+    "id": "tmpl_07cf25f8a0e35cdf67592774",
+    "name": "军师AI协调者",
+    "system_version": "v8",
+    "updated_at": "2026-11-25T06:43:53Z",
+    "skills": [],
+    "system_is_sole_rule_source": true,
+    "multiagent": {
+      "type": "coordinator",
+      "quant_agent": {"id": "agent_00wflfps12sxs2o560ap", "version": 5},
+      "risk_agent": {"id": "agent_00wflfq3h3cowgic0kji", "version": 4}
+    },
+    "mcp_default_policy": "always_deny",
+    "mcp_read_only_whitelist": [
+      "quote_stock_quote",
+      "quote_history_kline",
+      "quote_market_state",
+      "quote_option_chain",
+      "quote_order_book",
+      "quote_rt_data",
+      "quote_cur_kline",
+      "news_search",
+      "sim_trade_account_list",
+      "sim_trade_cash_info",
+      "sim_trade_position_list",
+      "sim_trade_history_order_list"
+    ],
+    "order_tools_available": false,
+    "dynamic_policy_assertions": {
+      "position_value_formula": "abs(qty)*vehiclePrice*multiplier",
+      "scale_formula": "clamp(40000/positionValue,0.5,3)",
+      "etf_20000_example": {"scale": 2, "tp_sl_pct": 3, "runner_activation_pct": 4, "runner_trail_pct": 4, "tp_sl_usd": 600},
+      "option_multiplier": 100,
+      "daily_target_pct": 15,
+      "force_flat_et": "15:50"
+    },
+    "price_in_reverse_analysis_required": true,
+    "unverified_user_premises_must_not_be_affirmed": true
+  },
+  "quant_agent": {
+    "id": "agent_00wflfps12sxs2o560ap",
+    "version": 5,
+    "updated_at": "2026-11-25T06:43:19.068441Z",
+    "skills": [],
+    "mcp_default_policy": "always_deny",
+    "mcp_read_only_whitelist": [
+      "quote_history_kline",
+      "quote_stock_quote",
+      "quote_market_state",
+      "sim_trade_account_list",
+      "sim_trade_cash_info",
+      "sim_trade_position_list"
+    ],
+    "order_tools_available": false
+  },
+  "risk_agent": {
+    "id": "agent_00wflfq3h3cowgic0kji",
+    "version": 4,
+    "updated_at": "2026-11-25T06:43:19.173806Z",
+    "skills": [],
+    "mcp_default_policy": "always_deny",
+    "mcp_read_only_whitelist": [
+      "sim_trade_account_list",
+      "sim_trade_cash_info",
+      "sim_trade_position_list",
+      "sim_trade_history_order_list"
+    ],
+    "order_tools_available": false
+  },
+  "quant_patrol_template": {
+    "id": "tmpl_98cad6edb3aa442af1a91cf7",
+    "system_version": "v2.3.1",
+    "updated_at": "2026-11-25T06:43:53Z",
+    "skills": [],
+    "mcp_default_policy": "always_deny",
+    "mcp_read_only_whitelist": [
+      "quote_cur_kline",
+      "quote_history_kline",
+      "quote_stock_quote",
+      "quote_rt_data",
+      "quote_market_state",
+      "sim_trade_account_list",
+      "sim_trade_cash_info",
+      "sim_trade_position_list"
+    ],
+    "order_tools_available": false
+  },
+  "schedules": [
+    {"id": "sched_f6ab240df5804836bbfdc61a", "name": "盘前扫描v2", "status": "active", "policy_version": "2.3.0", "updated_at": "2026-11-25T06:30:21Z", "next_run_at": "2026-11-25T13:30:00Z"},
+    {"id": "sched_727c65e69f8c93b4eed2e12c", "name": "量化巡逻（晚段）", "status": "active", "policy_version": "2.3.0", "updated_at": "2026-11-25T06:30:21Z", "next_run_at": "2026-11-25T14:00:00Z"},
+    {"id": "sched_11742ec586ab2d81833fa516", "name": "风控巡逻（晚段）", "status": "active", "policy_version": "2.3.0", "updated_at": "2026-11-25T06:30:21Z", "next_run_at": "2026-11-25T14:00:00Z"},
+    {"id": "sched_8e2a321aef94e89a4bf40512", "name": "量化巡逻（凌晨段）", "status": "active", "policy_version": "2.3.0", "updated_at": "2026-11-25T06:30:21Z", "next_run_at": "2026-11-25T16:00:00Z"},
+    {"id": "sched_7e64690c152de206bea0f5d1", "name": "风控巡逻（凌晨段）", "status": "active", "policy_version": "2.3.0", "updated_at": "2026-11-25T06:30:21Z", "next_run_at": "2026-11-25T16:00:00Z"},
+    {"id": "sched_13e7ffbcb6fb83a712d4c0bd", "name": "盘后复盘v2", "status": "active", "policy_version": "2.3.0", "updated_at": "2026-11-25T06:30:21Z", "next_run_at": "2026-11-25T21:30:00Z"}
+  ],
+  "notes": [
+    "The four previously bound custom Skills were unbound because their content could not be updated through the available QCA tool surface and older fixed examples could conflict with v2.3 arithmetic.",
+    "The Skill resources themselves were not deleted.",
+    "Future cron success remains unverified; historical 409 idempotency failures remain preserved in the original export.",
+    "No credential, token, callback URL, Vault value, or environment-file content is included."
+  ]
+}
